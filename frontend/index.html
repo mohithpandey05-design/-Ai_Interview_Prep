@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>PrepAI — Structured Technical Assessment &amp; Interview Platform</title>
+  <meta name="description" content="End-to-end technical hiring simulation: ATS resume audit, timed aptitude, multi-language coding judge, and video interview feedback.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" type="image/png" href="assets/logo-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="navbar" aria-label="Primary">
+    <a href="index.html" class="brand-logo">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="8 7 3 12 8 17"></polyline>
+          <polyline points="16 7 21 12 16 17"></polyline>
+          <line x1="14" y1="5" x2="10" y2="19"></line>
+        </svg>
+      </span>
+      <span class="brand-wordmark">Prep<em>AI</em></span>
+    </a>
+
+    <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-controls="navLinksMenu" aria-expanded="false" aria-label="Open navigation menu">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <div class="nav-links" id="navLinksMenu">
+      <a href="#roadmap" class="nav-link">Curriculum</a>
+      <a href="#how-it-works" class="nav-link">Pipeline</a>
+      <a href="#features" class="nav-link">Modules</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Switch theme">
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        <span class="theme-label">Light</span>
+      </button>
+      <a href="pages/login.html" class="btn btn-ghost btn-sm">Sign in</a>
+      <a href="pages/signup.html" class="btn btn-primary btn-sm">Get started</a>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- Asymmetric Editorial Hero -->
+    <section class="hero-section">
+      <div class="hero-top-grid">
+        <div>
+          <span class="mono-kicker">Technical Interview Pipeline</span>
+          <h1 class="hero-title">
+            Benchmark real engineering skill.
+            <span class="hero-title-muted">From resume parse to video defense.</span>
+          </h1>
+        </div>
+
+        <div class="hero-side-copy">
+          <p class="hero-subtitle">
+            PrepAI reads your resume once, calibrates a target engineering track, and evaluates aptitude, algorithmic coding, and spoken technical reasoning in one sequential loop.
+          </p>
+          <div class="hero-cta">
+            <a href="pages/signup.html" class="btn btn-primary btn-lg">
+              Start free assessment <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="pages/login.html" class="btn btn-secondary btn-lg">Sign in</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-specs">
+        <div class="hero-spec-cell">
+          <div class="hero-spec-val">4 Rounds</div>
+          <div class="hero-spec-lbl">Sequential assessment loop</div>
+        </div>
+        <div class="hero-spec-cell">
+          <div class="hero-spec-val">100+ Questions</div>
+          <div class="hero-spec-lbl">Timed quant, logic &amp; verbal bank</div>
+        </div>
+        <div class="hero-spec-cell">
+          <div class="hero-spec-val">16 Tracks</div>
+          <div class="hero-spec-lbl">Resume-calibrated role matching</div>
+        </div>
+        <div class="hero-spec-cell">
+          <div class="hero-spec-val">4 Compilers</div>
+          <div class="hero-spec-lbl">Python 3, C++, Java &amp; Node.js</div>
+        </div>
+      </div>
+
+      <!-- Coded Interactive Product Window -->
+      <div class="hero-visual" data-tab-group>
+        <div class="browser-chrome">
+          <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="browser-url">app.prepai.dev / workspace</div>
+          <div class="browser-meta">Track: Full Stack Developer</div>
+        </div>
+
+        <div class="showcase-tabs" role="tablist" aria-label="Workspace modules preview">
+          <button type="button" role="tab" id="tab-sheet" aria-selected="true" data-tab-target="panel-sheet" class="active">Assessment Sheet</button>
+          <button type="button" role="tab" id="tab-ide" aria-selected="false" tabindex="-1" data-tab-target="panel-ide">CodeStudio IDE</button>
+          <button type="button" role="tab" id="tab-interview" aria-selected="false" tabindex="-1" data-tab-target="panel-interview">Video Stage</button>
+          <button type="button" role="tab" id="tab-ats" aria-selected="false" tabindex="-1" data-tab-target="panel-ats">ATS Audit</button>
+        </div>
+
+        <div class="showcase-body">
+          <div role="tabpanel" id="panel-sheet" aria-labelledby="tab-sheet">
+            <div class="preview-sheet-top">
+              <div>
+                <strong style="color:var(--text-main); font-size:var(--text-sm);">Assessment Progress</strong>
+                <span style="margin-left:8px; font-size:var(--text-xs); color:var(--text-dim);">Full Stack Track</span>
+              </div>
+              <div class="preview-sheet-progress">
+                <span class="tabular-nums" style="font-size:var(--text-xs); color:var(--text-muted);">3 / 4 completed</span>
+                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 75%;"></div></div>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="preview-sheet-table">
+                <thead>
+                  <tr>
+                    <th scope="col">State</th>
+                    <th scope="col">Stage</th>
+                    <th scope="col">Scope</th>
+                    <th scope="col">Gate</th>
+                    <th scope="col" class="text-right">Score</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="preview-check done"><i class="fa-solid fa-check" aria-hidden="true"></i></span></td>
+                    <td><strong>Resume &amp; ATS Parse</strong></td>
+                    <td>React, Node.js, MySQL, DSA</td>
+                    <td><span class="badge badge-easy">Verified</span></td>
+                    <td class="text-right tabular-nums"><strong>86 / 100</strong></td>
+                  </tr>
+                  <tr>
+                    <td><span class="preview-check done"><i class="fa-solid fa-check" aria-hidden="true"></i></span></td>
+                    <td><strong>Aptitude Screening</strong></td>
+                    <td>15 Qs · Quantitative, Logical, Verbal</td>
+                    <td><span class="badge badge-medium">Min 60%</span></td>
+                    <td class="text-right tabular-nums"><strong>87%</strong></td>
+                  </tr>
+                  <tr>
+                    <td><span class="preview-check done"><i class="fa-solid fa-check" aria-hidden="true"></i></span></td>
+                    <td><strong>Coding Assessment</strong></td>
+                    <td>Arrays, Sliding Window, Graphs</td>
+                    <td><span class="badge badge-medium">Easy → Hard</span></td>
+                    <td class="text-right tabular-nums"><strong>12 / 12 Cases</strong></td>
+                  </tr>
+                  <tr>
+                    <td><span class="preview-check active"><i class="fa-solid fa-play" aria-hidden="true"></i></span></td>
+                    <td><strong>AI Video Interview</strong></td>
+                    <td>System Architecture &amp; Resume Probe</td>
+                    <td><span class="badge badge-hard">Live Video</span></td>
+                    <td class="text-right"><span style="font-size:var(--text-xs); color:var(--primary-text); font-weight:600;">Unlocked</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-ide" aria-labelledby="tab-ide" hidden>
+            <div class="preview-ide-grid">
+              <div class="preview-ide-card">
+                <div class="flex items-center justify-between mb-3">
+                  <strong style="color:var(--text-main);">2. Subarray Sum Equals K</strong>
+                  <span class="badge badge-medium">Medium</span>
+                </div>
+                <p style="font-size:var(--text-xs); color:var(--text-muted); margin-bottom:12px;">
+                  Given an integer array <code>nums</code> and integer <code>k</code>, return total continuous subarrays summing to <code>k</code>.
+                </p>
+                <div class="summary-info-box">
+                  <div class="info-row"><span>Input</span><strong>nums = [1, 2, 3], k = 3</strong></div>
+                  <div class="info-row"><span>Output</span><strong>2</strong></div>
+                  <div class="info-row"><span>Target</span><strong>O(n) time</strong></div>
+                </div>
+              </div>
+
+              <div class="preview-ide-card">
+                <div class="flex items-center justify-between mb-2">
+                  <span style="font-family:var(--font-mono); font-size:var(--text-xs); color:var(--text-muted);">solution.py</span>
+                  <span style="font-size:var(--text-xs); color:var(--text-dim);">Python 3</span>
+                </div>
+                <pre class="preview-code-block"><span class="kw">def</span> <span class="fn">subarraySum</span>(nums, k):
+    counts = {<span class="num">0</span>: <span class="num">1</span>}
+    curr = total = <span class="num">0</span>
+    <span class="kw">for</span> x <span class="kw">in</span> nums:
+        curr += x
+        total += counts.get(curr - k, <span class="num">0</span>)
+        counts[curr] = counts.get(curr, <span class="num">0</span>) + <span class="num">1</span>
+    <span class="kw">return</span> total</pre>
+                <div class="preview-judge-bar">
+                  <span>Accepted — Sample &amp; Hidden Suite</span>
+                  <span class="tabular-nums">12 / 12 passed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-interview" aria-labelledby="tab-interview" hidden>
+            <div class="preview-two-col">
+              <div class="preview-video-stage">
+                <div class="flex items-center justify-between">
+                  <span style="font-family:var(--font-mono); font-size:var(--text-xs); color:#f87171;">REC · Q3 / 5</span>
+                  <span class="tabular-nums" style="font-family:var(--font-mono); font-size:var(--text-xs); color:var(--text-muted);">01:24 / 02:00</span>
+                </div>
+                <p style="font-size:var(--text-xs); color:#d4d4d8; line-height:1.6;">
+                  Transcript: "We indexed the foreign keys in MySQL and moved read-heavy session lookups into an in-memory cache layer to cut tail latency..."
+                </p>
+                <div class="flex items-center justify-between" style="font-size:var(--text-xs); color:var(--text-dim);">
+                  <span>Webcam active</span>
+                  <span>Speech-to-text active</span>
+                </div>
+              </div>
+
+              <div class="preview-ide-card flex flex-col justify-between">
+                <strong style="font-size:var(--text-sm); color:var(--text-main); margin-bottom:8px;">Per-Category Grading</strong>
+                <div class="info-row"><span>Technical Depth</span><strong class="tabular-nums">88%</strong></div>
+                <div class="info-row"><span>Communication</span><strong class="tabular-nums">84%</strong></div>
+                <div class="info-row"><span>Problem Solving</span><strong class="tabular-nums">79%</strong></div>
+                <div class="info-row"><span>Role Relevance</span><strong class="tabular-nums">91%</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-ats" aria-labelledby="tab-ats" hidden>
+            <div class="preview-two-col">
+              <div class="preview-ide-card flex items-center gap-4">
+                <div class="score-circle" style="width:96px; height:96px; margin:0;">
+                  <div style="font-size:1.65rem;">86</div>
+                  <small>ATS</small>
+                </div>
+                <div>
+                  <div style="font-size:var(--text-xs); color:var(--text-dim); margin-bottom:4px;">Detected Track</div>
+                  <h3 style="font-size:var(--text-md);">Full Stack Developer</h3>
+                  <p style="font-size:var(--text-xs); color:var(--text-muted); margin-top:4px;">18 matched skills across frontend, API, and relational DBs.</p>
+                </div>
+              </div>
+
+              <div class="preview-ide-card">
+                <div style="font-size:var(--text-xs); font-weight:600; color:var(--text-muted); margin-bottom:8px;">Matched vs Missing</div>
+                <div class="tags-container mb-3">
+                  <span class="tag tag-success">JavaScript</span>
+                  <span class="tag tag-success">Node.js</span>
+                  <span class="tag tag-success">React</span>
+                  <span class="tag tag-success">MySQL</span>
+                </div>
+                <div class="tags-container">
+                  <span class="tag tag-danger">Docker</span>
+                  <span class="tag tag-danger">Redis</span>
+                  <span class="tag tag-danger">System Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Role Track Curriculum Sheet -->
+    <section id="roadmap" class="landing-section">
+      <div class="section-header-left">
+        <div>
+          <span class="mono-kicker">01 · Curriculum Tracks</span>
+          <h2>Role-adapted preparation sheets</h2>
+        </div>
+        <p>Select an engineering track to inspect how aptitude weighting, DSA patterns, and technical probes adjust.</p>
+      </div>
+
+      <div class="curriculum-card" data-tab-group>
+        <div class="curriculum-tabs" role="tablist" aria-label="Select engineering track">
+          <button type="button" role="tab" id="ctab-swe" aria-selected="true" data-tab-target="cpanel-swe" class="active">Software Engineer</button>
+          <button type="button" role="tab" id="ctab-fs" aria-selected="false" tabindex="-1" data-tab-target="cpanel-fs">Full Stack</button>
+          <button type="button" role="tab" id="ctab-be" aria-selected="false" tabindex="-1" data-tab-target="cpanel-be">Backend</button>
+          <button type="button" role="tab" id="ctab-ml" aria-selected="false" tabindex="-1" data-tab-target="cpanel-ml">AI / ML</button>
+        </div>
+
+        <div class="curriculum-body">
+          <div role="tabpanel" id="cpanel-swe" aria-labelledby="ctab-swe">
+            <details class="sheet-accordion" open>
+              <summary>
+                <span class="sheet-acc-left"><span class="sheet-acc-num">01</span><span>Data Structures &amp; Algorithms Core</span></span>
+                <span class="sheet-acc-count">Easy → Hard</span>
+              </summary>
+              <div class="sheet-acc-content">
+                <div class="sheet-topic-row"><strong>Arrays, Prefix Sums &amp; Two Pointers</strong><span class="badge badge-easy">Easy</span></div>
+                <div class="sheet-topic-row"><strong>Sliding Window &amp; Binary Search on Answer</strong><span class="badge badge-medium">Medium</span></div>
+                <div class="sheet-topic-row"><strong>Trees, Graphs (BFS/DFS) &amp; Dynamic Programming</strong><span class="badge badge-hard">Hard</span></div>
+              </div>
+            </details>
+            <details class="sheet-accordion">
+              <summary>
+                <span class="sheet-acc-left"><span class="sheet-acc-num">02</span><span>Aptitude &amp; Core CS Screening</span></span>
+                <span class="sheet-acc-count">15 Qs · 15m</span>
+              </summary>
+              <div class="sheet-acc-content">
+                <div class="sheet-topic-row"><strong>Quantitative &amp; Time-Complexity Reasoning</strong><span class="badge badge-easy">60% pass mark</span></div>
+                <div class="sheet-topic-row"><strong>Logical Deduction &amp; Verbal Analysis</strong><span class="badge badge-medium">Randomized</span></div>
+              </div>
+            </details>
+            <details class="sheet-accordion">
+              <summary>
+                <span class="sheet-acc-left"><span class="sheet-acc-num">03</span><span>AI Technical &amp; Resume Defense</span></span>
+                <span class="sheet-acc-count">Live Video + Probes</span>
+              </summary>
+              <div class="sheet-acc-content">
+                <div class="sheet-topic-row"><strong>Project Trade-offs &amp; Database Indexing</strong><span class="badge badge-medium">Adaptive</span></div>
+                <div class="sheet-topic-row"><strong>OS Concurrency, Networking &amp; Behavioral Prompts</strong><span class="badge badge-hard">Evidence Graded</span></div>
+              </div>
+            </details>
+          </div>
+
+          <div role="tabpanel" id="cpanel-fs" aria-labelledby="ctab-fs" hidden>
+            <details class="sheet-accordion" open>
+              <summary>
+                <span class="sheet-acc-left"><span class="sheet-acc-num">01</span><span>DOM, Async State &amp; API Algorithms</span></span>
+                <span class="sheet-acc-count">Full Stack Track</span>
+              </summary>
+              <div class="sheet-acc-content">
+                <div class="sheet-topic-row"><strong>Rate Limiters, LRU Cache &amp; Event Debouncing</strong><span class="badge badge-medium">Medium</span></div>
+                <div class="sheet-topic-row"><strong>REST Auth, JWT Flows &amp; Relational Schema Design</strong><span class="badge badge-hard">Video Defense</span></div>
+              </div>
+            </details>
+          </div>
+
+          <div role="tabpanel" id="cpanel-be" aria-labelledby="ctab-be" hidden>
+            <details class="sheet-accordion" open>
+              <summary>
+                <span class="sheet-acc-left"><span class="sheet-acc-num">01</span><span>Distributed Queues, Concurrency &amp; Indexing</span></span>
+                <span class="sheet-acc-count">Backend Track</span>
+              </summary>
+              <div class="sheet-acc-content">
+                <div class="sheet-topic-row"><strong>Interval Scheduling, Heaps &amp; Dependency Graphs</strong><span class="badge badge-medium">Medium</span></div>
+                <div class="sheet-topic-row"><strong>ACID Transactions, B-Tree Indexes &amp; Caching</strong><span class="badge badge-hard">Video Defense</span></div>
+              </div>
+            </details>
+          </div>
+
+          <div role="tabpanel" id="cpanel-ml" aria-labelledby="ctab-ml" hidden>
+            <details class="sheet-accordion" open>
+              <summary>
+                <span class="sheet-acc-left"><span class="sheet-acc-num">01</span><span>Vector Operations, Search &amp; Model Evaluation</span></span>
+                <span class="sheet-acc-count">AI / ML Track</span>
+              </summary>
+              <div class="sheet-acc-content">
+                <div class="sheet-topic-row"><strong>Matrix Traversals &amp; Nearest-Neighbor Search</strong><span class="badge badge-medium">Medium</span></div>
+                <div class="sheet-topic-row"><strong>Bias-Variance Trade-offs &amp; Inference Latency</strong><span class="badge badge-hard">Video Defense</span></div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pipeline Order (1px hairline matrix) -->
+    <section id="how-it-works" class="landing-section">
+      <div class="section-header-left">
+        <div>
+          <span class="mono-kicker">02 · Sequential Loop</span>
+          <h2>Four stages, gated in real order</h2>
+        </div>
+        <p>Each completed stage unlocks the next, mirroring a real technical interview funnel.</p>
+      </div>
+
+      <ol class="hairline-grid-4">
+        <li class="matrix-cell">
+          <span class="matrix-idx">STAGE 01</span>
+          <div class="matrix-head">Resume &amp; ATS Parse</div>
+          <p>Extract verified education and skills, compute ATS match score, and set your engineering track.</p>
+        </li>
+        <li class="matrix-cell">
+          <span class="matrix-idx">STAGE 02</span>
+          <div class="matrix-head">Aptitude Screening</div>
+          <p>Complete 15 randomized quantitative, logical, and verbal questions inside a strict 15-minute window.</p>
+        </li>
+        <li class="matrix-cell">
+          <span class="matrix-idx">STAGE 03</span>
+          <div class="matrix-head">Coding Studio</div>
+          <p>Solve role-matched algorithms in Python, C++, Java, or JS against public and hidden judge suites.</p>
+        </li>
+        <li class="matrix-cell">
+          <span class="matrix-idx">STAGE 04</span>
+          <div class="matrix-head">AI Video Interview</div>
+          <p>Record spoken technical answers on webcam with live transcription and per-question grading feedback.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Capabilities Matrix (1px hairline border-collapsed grid) -->
+    <section id="features" class="landing-section">
+      <div class="section-header-left">
+        <div>
+          <span class="mono-kicker">03 · Platform Modules</span>
+          <h2>Built as one cohesive system</h2>
+        </div>
+        <p>Every signal from your resume through your video transcript stays connected in one candidate profile.</p>
+      </div>
+
+      <div class="hairline-grid-3">
+        <article class="matrix-cell">
+          <div class="matrix-head"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i> ATS Resume Parser</div>
+          <p>Extracts skills and history automatically, reveals keyword gaps against target roles, and lets you edit any field manually.</p>
+        </article>
+        <article class="matrix-cell">
+          <div class="matrix-head"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Proctored Exam Cockpit</div>
+          <p>Palette-driven MCQ workspace with live answered counters, countdown timer warnings, and category score reporting.</p>
+        </article>
+        <article class="matrix-cell">
+          <div class="matrix-head"><i class="fa-solid fa-code" aria-hidden="true"></i> CodeStudio IDE</div>
+          <p>Syntax-highlighted editor with Zen Mode, progressive problem sheets, hints, editorial insights, and input/output diff drawers.</p>
+        </article>
+        <article class="matrix-cell">
+          <div class="matrix-head"><i class="fa-solid fa-video" aria-hidden="true"></i> Video Interview Stage</div>
+          <p>Pre-flight camera/mic check, spoken AI interviewer prompts, re-record control, live transcripts, and adaptive follow-ups.</p>
+        </article>
+        <article class="matrix-cell">
+          <div class="matrix-head"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i> Evidence Report</div>
+          <p>Category-level breakdown across Technical Depth, Communication, Problem Solving, Confidence, and Relevance.</p>
+        </article>
+        <article class="matrix-cell">
+          <div class="matrix-head"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Recruiter Console</div>
+          <p>Searchable candidate directory, per-candidate audit modal, aggregated pass metrics, and single-click CSV export.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="landing-section">
+      <div class="section-header-left">
+        <div>
+          <span class="mono-kicker">04 · Questions</span>
+          <h2>Common questions</h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do I need to upload a resume before taking tests?</summary>
+          <p>No — you can take the aptitude exam right away. Uploading a PDF resume tailors your ATS score, coding problem set, and AI interview prompts to your track.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which compilers does CodeStudio support?</summary>
+          <p>Python 3, C++ (GCC), Java, and JavaScript (Node.js), each pre-loaded with language templates and validated against both public samples and hidden test cases.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How is the video interview evaluated?</summary>
+          <p>Your recorded speech is transcribed live and graded per question across five dimensions alongside concrete strengths, growth areas, and study recommendations.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is there a recruiter or administrator console?</summary>
+          <p>Yes. Admin accounts include candidate lookup, stage completion tracking, full audit inspection modals, and CSV export.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Grounded Closing Band -->
+    <section class="landing-section">
+      <div class="closing-row">
+        <div>
+          <h2>Ready to run your assessment loop?</h2>
+          <p>Create an account in seconds and benchmark where you stand across all four stages.</p>
+        </div>
+        <div class="flex gap-3 flex-wrap">
+          <a href="pages/login.html" class="btn btn-secondary">Sign in</a>
+          <a href="pages/signup.html" class="btn btn-primary">Create free account <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="8 7 3 12 8 17"></polyline>
+              <polyline points="16 7 21 12 16 17"></polyline>
+              <line x1="14" y1="5" x2="10" y2="19"></line>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Prep<em>AI</em></span>
+        </a>
+        <p>Structured technical assessment, coding workspace, and AI interview evaluation pipeline.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#roadmap">Role Curriculum</a></li>
+          <li><a href="#how-it-works">Pipeline</a></li>
+          <li><a href="#features">Modules</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Workspace</h4>
+        <ul>
+          <li><a href="pages/dashboard.html">Interview Center</a></li>
+          <li><a href="pages/aptitude.html">Aptitude Exam</a></li>
+          <li><a href="pages/coding.html">CodeStudio IDE</a></li>
+          <li><a href="pages/interview.html">Video Interview</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="pages/signup.html">Create account</a></li>
+          <li><a href="pages/login.html">Sign in</a></li>
+          <li><a href="pages/profile.html">Profile &amp; ATS</a></li>
+          <li><a href="pages/forgot-password.html">Reset password</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <span>© 2026 PrepAI Technical Assessment Platform.</span>
+      <span>Node.js · MySQL · Google Gemini</span>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

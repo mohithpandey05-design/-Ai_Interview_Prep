@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start MySQL (Port 3306)",
+      "type": "shell",
+      "command": "powershell -NoProfile -Command \"if (-not (Test-NetConnection -ComputerName 127.0.0.1 -Port 3306 -InformationLevel Quiet)) { Start-Process wsl.exe -ArgumentList '-d','Ubuntu','-u','root','bash','-c','service mysql start && exec sleep infinity' -WindowStyle Hidden; for ($i=0; $i -lt 20; $i++) { if (Test-NetConnection -ComputerName 127.0.0.1 -Port 3306 -InformationLevel Quiet) { break }; Start-Sleep -Seconds 1 }; Write-Host 'MySQL started on port 3306.' } else { Write-Host 'MySQL is already running on port 3306.' }\"",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Start Backend (PrepAI)",
+      "type": "shell",
+      "command": "powershell -NoProfile -Command \"Set-Location '${workspaceFolder}/backend'; npm start\"",
+      "dependsOn": ["Start MySQL (Port 3306)"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Seed DSA & Aptitude Questions",
+      "type": "shell",
+      "command": "powershell -NoProfile -Command \"Set-Location '${workspaceFolder}/backend'; node seeder.js; if ($LASTEXITCODE -eq 0) { node codingSeeder.js }\"",
+      "dependsOn": ["Start MySQL (Port 3306)"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Open Platform in Browser",
+      "type": "shell",
+      "command": "powershell -NoProfile -Command \"Start-Process 'http://localhost:5001'\"",
+      "problemMatcher": []
+    }
+  ]
+}

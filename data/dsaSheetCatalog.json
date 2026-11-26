@@ -1,0 +1,4520 @@
+[
+  {
+    "sr": 1,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Array Basics",
+    "title": "Find Element at a Given Index",
+    "link": "https://www.geeksforgeeks.org/problems/c-array-print-an-element-set-25933/1",
+    "stars": 1
+  },
+  {
+    "sr": 2,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Array Basics",
+    "title": "Min and Max in Array",
+    "link": "https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1",
+    "stars": 1
+  },
+  {
+    "sr": 3,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Array Basics",
+    "title": "Sum of Array",
+    "link": "https://www.geeksforgeeks.org/problems/sum-of-array2326/1",
+    "stars": 1
+  },
+  {
+    "sr": 4,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Array Basics",
+    "title": "Sum of Digits",
+    "link": "https://www.geeksforgeeks.org/problems/sum-of-digits1742/1",
+    "stars": 1
+  },
+  {
+    "sr": 5,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Array Basics",
+    "title": "Check If Array is Sorted",
+    "link": "https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1",
+    "stars": 1
+  },
+  {
+    "sr": 6,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Array Basics",
+    "title": "Alternates In Array",
+    "link": "https://www.geeksforgeeks.org/problems/print-alternate-elements-of-an-array/0",
+    "stars": 1
+  },
+  {
+    "sr": 7,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Remove Duplicates from Array",
+    "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/",
+    "stars": 2
+  },
+  {
+    "sr": 8,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Second Largest in Array",
+    "link": "https://www.geeksforgeeks.org/problems/second-largest3735/1",
+    "stars": 2
+  },
+  {
+    "sr": 9,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Reverse an Array",
+    "link": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
+    "stars": 2
+  },
+  {
+    "sr": 10,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Missing Number",
+    "link": "https://leetcode.com/problems/missing-number/description/",
+    "stars": 2
+  },
+  {
+    "sr": 11,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Segregate 0s and 1s",
+    "link": "https://www.geeksforgeeks.org/problems/segregate-0s-and-1s5106/1",
+    "stars": 2
+  },
+  {
+    "sr": 12,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Maximum Consecutive Ones",
+    "link": "https://leetcode.com/problems/max-consecutive-ones/description/",
+    "stars": 2
+  },
+  {
+    "sr": 13,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Palindromic Array",
+    "link": "https://www.geeksforgeeks.org/problems/palindromic-array-1587115620/1",
+    "stars": 2
+  },
+  {
+    "sr": 14,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Move Zeroes to End",
+    "link": "https://leetcode.com/problems/move-zeroes/description/",
+    "stars": 2
+  },
+  {
+    "sr": 15,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Core Manipulations",
+    "title": "Sort array with 0's 1's and 2's (Dutch Flag)",
+    "link": "https://leetcode.com/problems/sort-colors/",
+    "stars": 2
+  },
+  {
+    "sr": 16,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Equilibrium Point",
+    "link": "https://www.geeksforgeeks.org/problems/equilibrium-point-1587115620/1",
+    "stars": 3
+  },
+  {
+    "sr": 17,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Reverse Integer",
+    "link": "https://leetcode.com/problems/reverse-integer/description/",
+    "stars": 3
+  },
+  {
+    "sr": 18,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Leaders in Array",
+    "link": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card",
+    "stars": 3
+  },
+  {
+    "sr": 19,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Increasing Array",
+    "link": "https://cses.fi/problemset/task/1094",
+    "stars": 3
+  },
+  {
+    "sr": 20,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Rearrange Array Elements by Sign",
+    "link": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+    "stars": 3
+  },
+  {
+    "sr": 21,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Rotate Array by One",
+    "link": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1",
+    "stars": 3
+  },
+  {
+    "sr": 22,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Intermediate Problems",
+    "title": "Majority Element I (Boyer - Moore)",
+    "link": "https://leetcode.com/problems/majority-element/",
+    "stars": 3
+  },
+  {
+    "sr": 23,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "Rotate Array by K steps",
+    "link": "https://leetcode.com/problems/rotate-array/",
+    "stars": 4
+  },
+  {
+    "sr": 24,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "Wiggle Sort II",
+    "link": "https://leetcode.com/problems/wiggle-sort-ii/description/",
+    "stars": 4
+  },
+  {
+    "sr": 25,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "Majority Element II",
+    "link": "https://leetcode.com/problems/majority-element-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 26,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "Best Time to Buy and Sell Stock",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/",
+    "stars": 4
+  },
+  {
+    "sr": 27,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "Next Permutation",
+    "link": "https://leetcode.com/problems/next-permutation/",
+    "stars": 4
+  },
+  {
+    "sr": 28,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "Maximum Value Of Expression",
+    "link": "https://www.geeksforgeeks.org/problems/maximum-value-of-expression2515/1",
+    "stars": 4
+  },
+  {
+    "sr": 29,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Arrays",
+    "subtopic": "Advanced Problems",
+    "title": "First Missing Positive",
+    "link": "https://leetcode.com/problems/first-missing-positive/",
+    "stars": 5
+  },
+  {
+    "sr": 30,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Basics",
+    "title": "Sum of elements in a matrix",
+    "link": "https://www.geeksforgeeks.org/problems/sum-of-elements-in-a-matrix2000/1",
+    "stars": 2
+  },
+  {
+    "sr": 31,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Basics",
+    "title": "Count Number Of Zeroes",
+    "link": "https://www.geeksforgeeks.org/problems/count-zeros-in-a-sorted-matrix/1",
+    "stars": 2
+  },
+  {
+    "sr": 32,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Basics",
+    "title": "Count Negative Numbers in a matrix",
+    "link": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/",
+    "stars": 2
+  },
+  {
+    "sr": 33,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Basics",
+    "title": "Matrix Diagonal Sum",
+    "link": "https://leetcode.com/problems/matrix-diagonal-sum/",
+    "stars": 2
+  },
+  {
+    "sr": 34,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Operations",
+    "title": "Addition of Two Square Matrix",
+    "link": "https://www.geeksforgeeks.org/problems/addition-of-two-square-matrices4916/1",
+    "stars": 3
+  },
+  {
+    "sr": 35,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Operations",
+    "title": "Multiply Matrices",
+    "link": "https://www.geeksforgeeks.org/problems/multiply-matrices/1",
+    "stars": 3
+  },
+  {
+    "sr": 36,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Matrix Operations",
+    "title": "Transpose Matrix",
+    "link": "https://leetcode.com/problems/transpose-matrix/",
+    "stars": 3
+  },
+  {
+    "sr": 37,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Advanced Matrix",
+    "title": "Spiral Matrix",
+    "link": "https://leetcode.com/problems/spiral-matrix/",
+    "stars": 4
+  },
+  {
+    "sr": 38,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Advanced Matrix",
+    "title": "ZigZag Matrix",
+    "link": "https://www.geeksforgeeks.org/problems/print-matrix-in-zig-zag-fashion--122748/1",
+    "stars": 4
+  },
+  {
+    "sr": 39,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Advanced Matrix",
+    "title": "Rotate Matrix (90°)",
+    "link": "https://leetcode.com/problems/rotate-image/",
+    "stars": 4
+  },
+  {
+    "sr": 40,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Advanced Matrix",
+    "title": "Determine Whether matrix can be obtained by rotation",
+    "link": "https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/",
+    "stars": 4
+  },
+  {
+    "sr": 41,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "2D Arrays",
+    "subtopic": "Advanced Matrix",
+    "title": "Set Matrix Zeroes",
+    "link": "https://leetcode.com/problems/set-matrix-zeroes/",
+    "stars": 5
+  },
+  {
+    "sr": 42,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Basic Maths",
+    "subtopic": "Number Theory Basics",
+    "title": "Check if a number is Armstrong",
+    "link": "https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1",
+    "stars": 1
+  },
+  {
+    "sr": 43,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Basic Maths",
+    "subtopic": "Number Theory Basics",
+    "title": "Print all Divisors of a Number",
+    "link": "https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1",
+    "stars": 1
+  },
+  {
+    "sr": 44,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Basic Maths",
+    "subtopic": "Number Theory Basics",
+    "title": "Check if a number is Prime",
+    "link": "https://www.geeksforgeeks.org/problems/prime-number2314/1",
+    "stars": 1
+  },
+  {
+    "sr": 45,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Basic Maths",
+    "subtopic": "Number Theory Basics",
+    "title": "GCD / HCF of 2 numbers",
+    "link": "https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1",
+    "stars": 1
+  },
+  {
+    "sr": 46,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Basic Maths",
+    "subtopic": "Number Theory Basics",
+    "title": "Prime Factorisation of a Number",
+    "link": "https://www.geeksforgeeks.org/problems/largest-prime-factor2601/1",
+    "stars": 2
+  },
+  {
+    "sr": 47,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Basic Maths",
+    "subtopic": "Number Theory Basics",
+    "title": "Count Primes in range L to R",
+    "link": "https://www.geeksforgeeks.org/problems/count-primes-in-range1604/1",
+    "stars": 3
+  },
+  {
+    "sr": 48,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Maximum Occuring Character",
+    "link": "https://www.geeksforgeeks.org/problems/maximum-occuring-character-1587115620/1",
+    "stars": 1
+  },
+  {
+    "sr": 49,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Remove Spaces",
+    "link": "https://www.geeksforgeeks.org/problems/remove-spaces0128/1",
+    "stars": 1
+  },
+  {
+    "sr": 50,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Print first letter of every word in the string",
+    "link": "https://www.geeksforgeeks.org/problems/print-first-letter-of-every-word-in-the-string3632/1",
+    "stars": 2
+  },
+  {
+    "sr": 51,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Remove Consecutive Characters",
+    "link": "https://www.geeksforgeeks.org/problems/consecutive-elements2306/1",
+    "stars": 2
+  },
+  {
+    "sr": 52,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Valid Palindrome",
+    "link": "https://leetcode.com/problems/valid-palindrome/description/",
+    "stars": 2
+  },
+  {
+    "sr": 53,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Valid Anagram",
+    "link": "https://leetcode.com/problems/valid-anagram/",
+    "stars": 2
+  },
+  {
+    "sr": 54,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Fundamentals",
+    "title": "Isomorphic Strings",
+    "link": "https://leetcode.com/problems/isomorphic-strings/",
+    "stars": 2
+  },
+  {
+    "sr": 55,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Manipulation",
+    "title": "Delete Characters To Make Fancy String",
+    "link": "https://leetcode.com/problems/delete-characters-to-make-fancy-string/description/",
+    "stars": 3
+  },
+  {
+    "sr": 56,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Manipulation",
+    "title": "Reverse Words in a String",
+    "link": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "stars": 3
+  },
+  {
+    "sr": 57,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Manipulation",
+    "title": "String to integer (atoi)",
+    "link": "https://leetcode.com/problems/string-to-integer-atoi/",
+    "stars": 3
+  },
+  {
+    "sr": 58,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Manipulation",
+    "title": "Roman to integer",
+    "link": "https://leetcode.com/problems/roman-to-integer/description/",
+    "stars": 3
+  },
+  {
+    "sr": 59,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Manipulation",
+    "title": "Rotate String",
+    "link": "https://leetcode.com/problems/rotate-string/description/",
+    "stars": 3
+  },
+  {
+    "sr": 60,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "String Manipulation",
+    "title": "Longest common prefix",
+    "link": "https://leetcode.com/problems/longest-common-prefix/description/",
+    "stars": 3
+  },
+  {
+    "sr": 61,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "Advanced Problems",
+    "title": "Longest palindromic substring",
+    "link": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "stars": 4
+  },
+  {
+    "sr": 62,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "Advanced Problems",
+    "title": "Multiply Two Strings",
+    "link": "https://www.geeksforgeeks.org/problems/multiply-two-strings/1",
+    "stars": 4
+  },
+  {
+    "sr": 63,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "Advanced Problems",
+    "title": "Maximum Nesting Depth of the Parentheses",
+    "link": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+    "stars": 4
+  },
+  {
+    "sr": 64,
+    "phase": "PHASE 1 : FUNDAMENTALS & LINEAR DATA STRUCTURES",
+    "topic": "Strings",
+    "subtopic": "Advanced Problems",
+    "title": "Beauty Of All substrings",
+    "link": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+    "stars": 4
+  },
+  {
+    "sr": 65,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Search X in sorted array",
+    "link": "https://leetcode.com/problems/binary-search/description/",
+    "stars": 2
+  },
+  {
+    "sr": 66,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Lower Bound",
+    "link": "https://www.geeksforgeeks.org/problems/implement-lower-bound/1",
+    "stars": 2
+  },
+  {
+    "sr": 67,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Upper Bound",
+    "link": "https://www.geeksforgeeks.org/problems/implement-upper-bound/1",
+    "stars": 2
+  },
+  {
+    "sr": 68,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Search insert position",
+    "link": "https://leetcode.com/problems/search-insert-position/",
+    "stars": 2
+  },
+  {
+    "sr": 69,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Floor In Sorted Array",
+    "link": "https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1",
+    "stars": 2
+  },
+  {
+    "sr": 70,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Ceil In Sorted Array",
+    "link": "https://www.geeksforgeeks.org/problems/ceil-in-a-sorted-array/1",
+    "stars": 2
+  },
+  {
+    "sr": 71,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Guess Number Higher or Lower API",
+    "link": "https://leetcode.com/problems/guess-number-higher-or-lower/description/",
+    "stars": 2
+  },
+  {
+    "sr": 72,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "First 1 in a Sorted Binary Array",
+    "link": "https://www.geeksforgeeks.org/problems/index-of-first-1-in-a-sorted-array-of-0s-and-1s4048/1",
+    "stars": 2
+  },
+  {
+    "sr": 73,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Kth Missing Positive Number",
+    "link": "https://leetcode.com/problems/kth-missing-positive-number/description/",
+    "stars": 2
+  },
+  {
+    "sr": 74,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Basics",
+    "title": "Find minimum in Rotated Sorted Array",
+    "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "stars": 2
+  },
+  {
+    "sr": 75,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Intermediate",
+    "title": "First and last occurrence",
+    "link": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/description/",
+    "stars": 3
+  },
+  {
+    "sr": 76,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Intermediate",
+    "title": "Search in rotated sorted array-I",
+    "link": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "stars": 3
+  },
+  {
+    "sr": 77,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Intermediate",
+    "title": "Search in rotated sorted array-II",
+    "link": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 78,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Intermediate",
+    "title": "Single element in a Sorted Array",
+    "link": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+    "stars": 3
+  },
+  {
+    "sr": 79,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Intermediate",
+    "title": "Find kth Rotation",
+    "link": "https://www.geeksforgeeks.org/problems/rotation4723/1",
+    "stars": 3
+  },
+  {
+    "sr": 80,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 1D Array Intermediate",
+    "title": "Find Peak Element",
+    "link": "https://leetcode.com/problems/find-peak-element/",
+    "stars": 3
+  },
+  {
+    "sr": 81,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 2D Arrays",
+    "title": "Count Negative Numbers in a Sorted Matrix",
+    "link": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/description/",
+    "stars": 2
+  },
+  {
+    "sr": 82,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 2D Arrays",
+    "title": "Find row with maximum 1's",
+    "link": "https://leetcode.com/problems/row-with-maximum-ones/description/",
+    "stars": 2
+  },
+  {
+    "sr": 83,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 2D Arrays",
+    "title": "Search a 2D Matrix I",
+    "link": "https://leetcode.com/problems/search-a-2d-matrix/description/",
+    "stars": 2
+  },
+  {
+    "sr": 84,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 2D Arrays",
+    "title": "Search a 2D Matrix  II",
+    "link": "https://leetcode.com/problems/search-a-2d-matrix-ii/description/",
+    "stars": 3
+  },
+  {
+    "sr": 85,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 2D Arrays",
+    "title": "Find Peak Element - II",
+    "link": "https://leetcode.com/problems/find-a-peak-element-ii/description/",
+    "stars": 4
+  },
+  {
+    "sr": 86,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on 2D Arrays",
+    "title": "Median in a row-wise sorted Matrix",
+    "link": "https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1",
+    "stars": 4
+  },
+  {
+    "sr": 87,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Sqrt (x)",
+    "link": "https://leetcode.com/problems/sqrtx/",
+    "stars": 2
+  },
+  {
+    "sr": 88,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Valid Perfect Square",
+    "link": "https://leetcode.com/problems/valid-perfect-square/description/",
+    "stars": 2
+  },
+  {
+    "sr": 89,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Find Nth root of a number",
+    "link": "https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1",
+    "stars": 3
+  },
+  {
+    "sr": 90,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Koko eating bananas",
+    "link": "https://leetcode.com/problems/koko-eating-bananas/",
+    "stars": 3
+  },
+  {
+    "sr": 91,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Find the Smallest Divisor Given a Threshold",
+    "link": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+    "stars": 3
+  },
+  {
+    "sr": 92,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Minimum Speed to Arrive on Time",
+    "link": "https://leetcode.com/problems/minimum-speed-to-arrive-on-time/",
+    "stars": 3
+  },
+  {
+    "sr": 93,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Minimum days to make M bouquets",
+    "link": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+    "stars": 3
+  },
+  {
+    "sr": 94,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Capacity to Ship Packages Within D Days",
+    "link": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+    "stars": 3
+  },
+  {
+    "sr": 95,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Book Allocation Problem",
+    "link": "https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1",
+    "stars": 3
+  },
+  {
+    "sr": 96,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Split Array Largest Sum",
+    "link": "https://leetcode.com/problems/split-array-largest-sum/",
+    "stars": 4
+  },
+  {
+    "sr": 97,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Painter's Partition Problem",
+    "link": "https://www.geeksforgeeks.org/problems/the-painters-partition-problem1535/1",
+    "stars": 4
+  },
+  {
+    "sr": 98,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "K-th element of two sorted Arrays",
+    "link": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1",
+    "stars": 4
+  },
+  {
+    "sr": 99,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Aggressive Cows",
+    "link": "https://www.geeksforgeeks.org/problems/aggressive-cows/0",
+    "stars": 5
+  },
+  {
+    "sr": 100,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Minimize Max Distance to Gas Station",
+    "link": "https://www.geeksforgeeks.org/problems/minimize-max-distance-to-gas-station/1",
+    "stars": 5
+  },
+  {
+    "sr": 101,
+    "phase": "PHASE 2 : SEARCHING ALGORITHM",
+    "topic": "Binary Search",
+    "subtopic": "BS on Answer",
+    "title": "Median of Two Sorted Arrays",
+    "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/description/",
+    "stars": 5
+  },
+  {
+    "sr": 102,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Introduction to Recursion",
+    "title": "Print 1 to N without using loops",
+    "link": "https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1",
+    "stars": 1
+  },
+  {
+    "sr": 103,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Introduction to Recursion",
+    "title": "Print N to 1 without loop",
+    "link": "",
+    "stars": 1
+  },
+  {
+    "sr": 104,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Introduction to Recursion",
+    "title": "Sum of first N numbers",
+    "link": "https://www.geeksforgeeks.org/problems/sum-of-series2811/1",
+    "stars": 1
+  },
+  {
+    "sr": 105,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Introduction to Recursion",
+    "title": "Factorial of a given number",
+    "link": "https://www.geeksforgeeks.org/problems/factorial5739/1",
+    "stars": 1
+  },
+  {
+    "sr": 106,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Introduction to Recursion",
+    "title": "Fibonacci Number",
+    "link": "https://leetcode.com/problems/fibonacci-number/",
+    "stars": 1
+  },
+  {
+    "sr": 107,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Recursion on Arrays & Math",
+    "title": "Reverse an array",
+    "link": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
+    "stars": 2
+  },
+  {
+    "sr": 108,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Recursion on Arrays & Math",
+    "title": "Pow(x, n)",
+    "link": "https://leetcode.com/problems/powx-n/",
+    "stars": 2
+  },
+  {
+    "sr": 109,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Recursion on Arrays & Math",
+    "title": "Count Good Numbers",
+    "link": "https://leetcode.com/problems/count-good-numbers/",
+    "stars": 2
+  },
+  {
+    "sr": 110,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Recursion on Arrays & Math",
+    "title": "Recursive Implementation of atoi()",
+    "link": "https://www.geeksforgeeks.org/problems/implement-atoi/1",
+    "stars": 3
+  },
+  {
+    "sr": 111,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Recursion",
+    "subtopic": "Recursion On strings",
+    "title": "Generate Binary Strings Without Consecutive 1s",
+    "link": "https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/",
+    "stars": 3
+  },
+  {
+    "sr": 112,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Sorting Fundamentals",
+    "title": "Linear Search",
+    "link": "https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1",
+    "stars": 1
+  },
+  {
+    "sr": 113,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Sorting Fundamentals",
+    "title": "Sort An Array (Implement Merge / Quick Sort)",
+    "link": "https://leetcode.com/problems/sort-an-array/description/",
+    "stars": 2
+  },
+  {
+    "sr": 114,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Sorting Fundamentals",
+    "title": "Sort Array By Parity",
+    "link": "https://leetcode.com/problems/sort-array-by-parity-ii/description/?envType=problem-list-v2&envId=sorting",
+    "stars": 2
+  },
+  {
+    "sr": 115,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Sorting Fundamentals",
+    "title": "Maximum Gap",
+    "link": "https://leetcode.com/problems/maximum-gap/description/?envType=problem-list-v2&envId=sorting",
+    "stars": 3
+  },
+  {
+    "sr": 116,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Custom Comparator Sorting",
+    "title": "Sort Elements by Decreasing Frequency",
+    "link": "https://www.geeksforgeeks.org/problems/sorting-elements-of-an-array-by-frequency-1587115621/1",
+    "stars": 3
+  },
+  {
+    "sr": 117,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Custom Comparator Sorting",
+    "title": "Reorder Data In Log Files",
+    "link": "https://leetcode.com/problems/reorder-data-in-log-files/description/?envType=problem-list-v2&envId=sorting",
+    "stars": 4
+  },
+  {
+    "sr": 118,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Advanced Sorting",
+    "title": "Merge Intervals",
+    "link": "https://leetcode.com/problems/merge-intervals/description/",
+    "stars": 3
+  },
+  {
+    "sr": 119,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Advanced Sorting",
+    "title": "Count Inversions (Merge Sort)",
+    "link": "https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1",
+    "stars": 5
+  },
+  {
+    "sr": 120,
+    "phase": "PHASE 3 : ALGORITHMIC THINKING",
+    "topic": "Sorting",
+    "subtopic": "Advanced Sorting",
+    "title": "Reverse Pairs (Merge Sort)",
+    "link": "https://leetcode.com/problems/reverse-pairs/",
+    "stars": 5
+  },
+  {
+    "sr": 121,
+    "phase": "PHASE 4 : OBJECT ORIENTED CONCEPTS",
+    "topic": "OOPS",
+    "subtopic": "OOPS Fundamentals",
+    "title": "Classes, Objects & Constructors",
+    "link": "",
+    "stars": 1
+  },
+  {
+    "sr": 122,
+    "phase": "PHASE 4 : OBJECT ORIENTED CONCEPTS",
+    "topic": "OOPS",
+    "subtopic": "OOPS Fundamentals",
+    "title": "Inheritance & Polymorphism",
+    "link": "",
+    "stars": 2
+  },
+  {
+    "sr": 123,
+    "phase": "PHASE 4 : OBJECT ORIENTED CONCEPTS",
+    "topic": "OOPS",
+    "subtopic": "OOPS Fundamentals",
+    "title": "Encapsulation & Abstraction",
+    "link": "",
+    "stars": 2
+  },
+  {
+    "sr": 124,
+    "phase": "PHASE 4 : OBJECT ORIENTED CONCEPTS",
+    "topic": "OOPS",
+    "subtopic": "OOPS Fundamentals",
+    "title": "Interfaces & Abstract Classes",
+    "link": "",
+    "stars": 3
+  },
+  {
+    "sr": 125,
+    "phase": "PHASE 4 : OBJECT ORIENTED CONCEPTS",
+    "topic": "OOPS",
+    "subtopic": "Design Patterns",
+    "title": "Singleton Pattern",
+    "link": "",
+    "stars": 3
+  },
+  {
+    "sr": 126,
+    "phase": "PHASE 4 : OBJECT ORIENTED CONCEPTS",
+    "topic": "OOPS",
+    "subtopic": "Design Patterns",
+    "title": "Factory Pattern",
+    "link": "",
+    "stars": 4
+  },
+  {
+    "sr": 127,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Foundation",
+    "title": "Array to Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1",
+    "stars": 1
+  },
+  {
+    "sr": 128,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Foundation",
+    "title": "Count Nodes / Find Length of Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1",
+    "stars": 1
+  },
+  {
+    "sr": 129,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Foundation",
+    "title": "Search in a Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1",
+    "stars": 1
+  },
+  {
+    "sr": 130,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Insert Node at Head / Tail",
+    "link": "https://www.hackerrank.com/challenges/insert-a-node-at-the-tail-of-a-linked-list/problem",
+    "stars": 2
+  },
+  {
+    "sr": 131,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Insert in Middle of Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/insert-in-middle-of-linked-list/1",
+    "stars": 2
+  },
+  {
+    "sr": 132,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Remove Linked List Elements (By Value)",
+    "link": "https://leetcode.com/problems/remove-linked-list-elements/",
+    "stars": 2
+  },
+  {
+    "sr": 133,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Remove Duplicates from Sorted List",
+    "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+    "stars": 2
+  },
+  {
+    "sr": 134,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Delete Node in a Linked List (Given only node ref)",
+    "link": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+    "stars": 3
+  },
+  {
+    "sr": 135,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Remove Duplicates from Unsorted List",
+    "link": "https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/",
+    "stars": 3
+  },
+  {
+    "sr": 136,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Insertion and Deletion",
+    "title": "Delete the Middle Node of a Linked List",
+    "link": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+    "stars": 3
+  },
+  {
+    "sr": 137,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Middle of the Linked List",
+    "link": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "stars": 2
+  },
+  {
+    "sr": 138,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Linked List Cycle",
+    "link": "https://leetcode.com/problems/linked-list-cycle/",
+    "stars": 2
+  },
+  {
+    "sr": 139,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Intersection of Two Linked Lists",
+    "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+    "stars": 2
+  },
+  {
+    "sr": 140,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Length of Loop in Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/find-length-of-loop/1",
+    "stars": 3
+  },
+  {
+    "sr": 141,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Linked List Cycle II (Find Starting Point)",
+    "link": "https://leetcode.com/problems/linked-list-cycle-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 142,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Remove Loop in Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1",
+    "stars": 3
+  },
+  {
+    "sr": 143,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Fast and Slow Pointer",
+    "title": "Remove Nth Node From End of List",
+    "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+    "stars": 3
+  },
+  {
+    "sr": 144,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Reversals and Rotations",
+    "title": "Reverse a Linked List (Iterative & Recursive)",
+    "link": "https://leetcode.com/problems/reverse-linked-list/",
+    "stars": 2
+  },
+  {
+    "sr": 145,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Reversals and Rotations",
+    "title": "Palindrome Linked List",
+    "link": "https://leetcode.com/problems/palindrome-linked-list/",
+    "stars": 2
+  },
+  {
+    "sr": 146,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Reversals and Rotations",
+    "title": "Swap Nodes in Pairs",
+    "link": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+    "stars": 3
+  },
+  {
+    "sr": 147,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Reversals and Rotations",
+    "title": "Odd Even Linked List (By Index)",
+    "link": "https://leetcode.com/problems/odd-even-linked-list/",
+    "stars": 3
+  },
+  {
+    "sr": 148,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Reversals and Rotations",
+    "title": "Reorder List",
+    "link": "https://leetcode.com/problems/reorder-list/",
+    "stars": 4
+  },
+  {
+    "sr": 149,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Reversals and Rotations",
+    "title": "Rotate List",
+    "link": "https://leetcode.com/problems/rotate-list/",
+    "stars": 4
+  },
+  {
+    "sr": 150,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Math in Linked List",
+    "title": "Add One to a Number Represented by LL",
+    "link": "https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1",
+    "stars": 3
+  },
+  {
+    "sr": 151,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Math in Linked List",
+    "title": "Add Two Numbers (Reverse Order)",
+    "link": "https://leetcode.com/problems/add-two-numbers/",
+    "stars": 3
+  },
+  {
+    "sr": 152,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Math in Linked List",
+    "title": "Add Two Numbers II (Forward Order)",
+    "link": "https://leetcode.com/problems/add-two-numbers-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 153,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Sorting, Merging & Segregating",
+    "title": "Merge Two Sorted Lists",
+    "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "stars": 2
+  },
+  {
+    "sr": 154,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Sorting, Merging & Segregating",
+    "title": "Sort a Linked List of 0s, 1s, and 2s",
+    "link": "https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1",
+    "stars": 3
+  },
+  {
+    "sr": 155,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Sorting, Merging & Segregating",
+    "title": "Segregate Even and Odd Nodes (By Value)",
+    "link": "https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1",
+    "stars": 3
+  },
+  {
+    "sr": 156,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Sorting, Merging & Segregating",
+    "title": "Partition List",
+    "link": "https://leetcode.com/problems/partition-list/",
+    "stars": 4
+  },
+  {
+    "sr": 157,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Sorting, Merging & Segregating",
+    "title": "Insertion Sort List",
+    "link": "https://leetcode.com/problems/insertion-sort-list/",
+    "stars": 4
+  },
+  {
+    "sr": 158,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Sorting, Merging & Segregating",
+    "title": "Sort List (Merge Sort on LL)",
+    "link": "https://leetcode.com/problems/sort-list/",
+    "stars": 5
+  },
+  {
+    "sr": 159,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Array to Doubly Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/create-a-doubly-linked-list-from-a-given-array/1",
+    "stars": 1
+  },
+  {
+    "sr": 160,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Insert/Delete in a Doubly Linked List",
+    "link": "",
+    "stars": 2
+  },
+  {
+    "sr": 161,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Reverse a Doubly Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1",
+    "stars": 2
+  },
+  {
+    "sr": 162,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Remove Duplicates from Sorted DLL",
+    "link": "https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1",
+    "stars": 2
+  },
+  {
+    "sr": 163,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Insert in Sorted way in a Sorted DLL",
+    "link": "https://www.geeksforgeeks.org/problems/insert-in-sorted-way-in-a-sorted-dll/1",
+    "stars": 3
+  },
+  {
+    "sr": 164,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Delete all occurrences of a key in DLL",
+    "link": "https://www.geeksforgeeks.org/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list/1",
+    "stars": 3
+  },
+  {
+    "sr": 165,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Doubly Linked Lists (DLL)",
+    "title": "Find Pairs with Given Sum in a DLL",
+    "link": "https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1",
+    "stars": 3
+  },
+  {
+    "sr": 166,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Advanced Problems",
+    "title": "Copy List with Random Pointer (Clone LL)",
+    "link": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+    "stars": 4
+  },
+  {
+    "sr": 167,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Advanced Problems",
+    "title": "Flattening a Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1",
+    "stars": 4
+  },
+  {
+    "sr": 168,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Advanced Problems",
+    "title": "Reverse Linked List in Groups of Size K",
+    "link": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+    "stars": 5
+  },
+  {
+    "sr": 169,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Linkedlist",
+    "subtopic": "Advanced Problems",
+    "title": "Reverse Alternate K Nodes",
+    "link": "https://leetcode.com/problems/reverse-nodes-in-k-group/description/",
+    "stars": 5
+  },
+  {
+    "sr": 170,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Core Implementation",
+    "title": "Implement Stack using Arrays",
+    "link": "https://www.geeksforgeeks.org/problems/implement-stack-using-array/1",
+    "stars": 1
+  },
+  {
+    "sr": 171,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Core Implementation",
+    "title": "Implement Stack using Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1",
+    "stars": 1
+  },
+  {
+    "sr": 172,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Parentheses & String Parsing",
+    "title": "Valid Parentheses",
+    "link": "https://leetcode.com/problems/valid-parentheses/",
+    "stars": 2
+  },
+  {
+    "sr": 173,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Parentheses & String Parsing",
+    "title": "Remove Outermost Parentheses",
+    "link": "https://leetcode.com/problems/remove-outermost-parentheses/",
+    "stars": 2
+  },
+  {
+    "sr": 174,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Parentheses & String Parsing",
+    "title": "Remove All Adjacent Duplicates In String",
+    "link": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+    "stars": 2
+  },
+  {
+    "sr": 175,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Parentheses & String Parsing",
+    "title": "Minimum Add to Make Parentheses Valid",
+    "link": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+    "stars": 2
+  },
+  {
+    "sr": 176,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Parentheses & String Parsing",
+    "title": "Minimum Remove to Make Valid Parentheses",
+    "link": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/",
+    "stars": 3
+  },
+  {
+    "sr": 177,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Parentheses & String Parsing",
+    "title": "Evaluate Reverse Polish Notation",
+    "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+    "stars": 3
+  },
+  {
+    "sr": 178,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Recursion Based Stack Problems",
+    "title": "Sort a Stack Using Recursion",
+    "link": "https://www.geeksforgeeks.org/problems/sort-a-stack/1",
+    "stars": 3
+  },
+  {
+    "sr": 179,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Recursion Based Stack Problems",
+    "title": "Reverse a Stack (Using Recursion)",
+    "link": "https://www.geeksforgeeks.org/problems/reverse-a-stack/1",
+    "stars": 3
+  },
+  {
+    "sr": 180,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Expression Conversions",
+    "title": "Infix to Postfix Conversion",
+    "link": "https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1",
+    "stars": 2
+  },
+  {
+    "sr": 181,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Expression Conversions",
+    "title": "Prefix to Infix Conversion",
+    "link": "https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1",
+    "stars": 2
+  },
+  {
+    "sr": 182,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Expression Conversions",
+    "title": "Postfix to Prefix Conversion",
+    "link": "https://www.geeksforgeeks.org/problems/postfix-to-prefix-conversion/1",
+    "stars": 2
+  },
+  {
+    "sr": 183,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Expression Conversions",
+    "title": "Infix to Prefix Conversion",
+    "link": "https://www.geeksforgeeks.org/problems/infix-to-prefix-notation/1",
+    "stars": 3
+  },
+  {
+    "sr": 184,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Next Greater Element I",
+    "link": "https://leetcode.com/problems/next-greater-element-i/",
+    "stars": 2
+  },
+  {
+    "sr": 185,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Next Smaller Element / Help Classmates",
+    "link": "https://www.geeksforgeeks.org/problems/help-classmates--141631/1",
+    "stars": 3
+  },
+  {
+    "sr": 186,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Next Greater Element II (Circular Array)",
+    "link": "https://leetcode.com/problems/next-greater-element-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 187,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Stock Span Problem",
+    "link": "https://leetcode.com/problems/online-stock-span/",
+    "stars": 3
+  },
+  {
+    "sr": 188,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Number of Greater Elements to the Right",
+    "link": "https://www.geeksforgeeks.org/problems/number-of-nges-to-the-right/1",
+    "stars": 3
+  },
+  {
+    "sr": 189,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Asteroid Collision",
+    "link": "https://leetcode.com/problems/asteroid-collision/",
+    "stars": 3
+  },
+  {
+    "sr": 190,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Remove K Digits",
+    "link": "https://leetcode.com/problems/remove-k-digits/",
+    "stars": 4
+  },
+  {
+    "sr": 191,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "The Monotonic Stack Pattern",
+    "title": "Remove Duplicate Letters",
+    "link": "https://leetcode.com/problems/remove-duplicate-letters/",
+    "stars": 4
+  },
+  {
+    "sr": 192,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Advanced Monotonic Stack & Applications",
+    "title": "Largest Rectangle in Histogram",
+    "link": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+    "stars": 4
+  },
+  {
+    "sr": 193,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Advanced Monotonic Stack & Applications",
+    "title": "Sum of Subarray Minimums",
+    "link": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+    "stars": 4
+  },
+  {
+    "sr": 194,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Advanced Monotonic Stack & Applications",
+    "title": "Sum of Subarray Ranges",
+    "link": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "stars": 4
+  },
+  {
+    "sr": 195,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Advanced Monotonic Stack & Applications",
+    "title": "Maximal Rectangle (2D Grid)",
+    "link": "https://leetcode.com/problems/maximal-rectangle/",
+    "stars": 5
+  },
+  {
+    "sr": 196,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Classic Design Problems",
+    "title": "Min Stack (Design a stack with O(1) getMin)",
+    "link": "https://leetcode.com/problems/min-stack/description/",
+    "stars": 3
+  },
+  {
+    "sr": 197,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Stacks",
+    "subtopic": "Classic Design Problems",
+    "title": "The Celebrity Problem (Elimination via Stack)",
+    "link": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1",
+    "stars": 3
+  },
+  {
+    "sr": 198,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Implementation",
+    "title": "Implement Queue using Arrays",
+    "link": "https://www.geeksforgeeks.org/problems/implement-queue-using-array/1",
+    "stars": 1
+  },
+  {
+    "sr": 199,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Implementation",
+    "title": "Implement Queue using Linked List",
+    "link": "https://www.geeksforgeeks.org/problems/implement-queue-using-linked-list/1",
+    "stars": 1
+  },
+  {
+    "sr": 200,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Implementation",
+    "title": "Implement Queue using Stacks",
+    "link": "https://leetcode.com/problems/implement-queue-using-stacks/",
+    "stars": 2
+  },
+  {
+    "sr": 201,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Implementation",
+    "title": "Implement Stack using Queues",
+    "link": "https://leetcode.com/problems/implement-stack-using-queues/",
+    "stars": 2
+  },
+  {
+    "sr": 202,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Implementation",
+    "title": "Reverse First K elements of Queue",
+    "link": "https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1",
+    "stars": 2
+  },
+  {
+    "sr": 203,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Applications",
+    "title": "Number of Students Unable to Eat Lunch",
+    "link": "https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/",
+    "stars": 2
+  },
+  {
+    "sr": 204,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Queue Applications",
+    "title": "First non-repeating character in a stream",
+    "link": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+    "stars": 3
+  },
+  {
+    "sr": 205,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Deque & Sliding Window Max",
+    "title": "Sliding Window Maximum",
+    "link": "https://leetcode.com/problems/sliding-window-maximum/",
+    "stars": 4
+  },
+  {
+    "sr": 206,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Deque & Sliding Window Max",
+    "title": "Longest Continuous Subarray With Abs Diff ≤ Limit",
+    "link": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+    "stars": 4
+  },
+  {
+    "sr": 207,
+    "phase": "PHASE 5 : ADVANCED LINEAR DATA STRUCTURES",
+    "topic": "Queues",
+    "subtopic": "Deque & Sliding Window Max",
+    "title": "Constrained Subsequence Sum",
+    "link": "https://leetcode.com/problems/constrained-subsequence-sum/",
+    "stars": 5
+  },
+  {
+    "sr": 208,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Preorder Traversal (Recursive & Iterative)",
+    "link": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "stars": 3
+  },
+  {
+    "sr": 209,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Inorder Traversal (Recursive & Iterative)",
+    "link": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "stars": 3
+  },
+  {
+    "sr": 210,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Postorder Traversal (Recursive & Iterative)",
+    "link": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "stars": 3
+  },
+  {
+    "sr": 211,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Binary Tree Level Order Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+    "stars": 4
+  },
+  {
+    "sr": 212,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+    "stars": 4
+  },
+  {
+    "sr": 213,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Left / Right View of Binary Tree",
+    "link": "https://leetcode.com/problems/binary-tree-right-side-view/",
+    "stars": 4
+  },
+  {
+    "sr": 214,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Top / Bottom View of Binary Tree",
+    "link": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
+    "stars": 4
+  },
+  {
+    "sr": 215,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Boundary Traversal of Binary Tree",
+    "link": "https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1",
+    "stars": 4
+  },
+  {
+    "sr": 216,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Diagonal Traversal of Binary Tree",
+    "link": "https://www.geeksforgeeks.org/problems/diagonal-traversal-of-binary-tree/1",
+    "stars": 4
+  },
+  {
+    "sr": 217,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Traversals & Views (Fundamentals)",
+    "title": "Vertical Order Traversal of a Binary Tree",
+    "link": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 218,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Maximum Depth of Binary Tree",
+    "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "stars": 3
+  },
+  {
+    "sr": 219,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Same Tree",
+    "link": "https://leetcode.com/problems/same-tree/",
+    "stars": 3
+  },
+  {
+    "sr": 220,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Invert Binary Tree",
+    "link": "https://leetcode.com/problems/invert-binary-tree/",
+    "stars": 3
+  },
+  {
+    "sr": 221,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Symmetric Tree",
+    "link": "https://leetcode.com/problems/symmetric-tree/",
+    "stars": 4
+  },
+  {
+    "sr": 222,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Maximum Width of Binary Tree",
+    "link": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+    "stars": 4
+  },
+  {
+    "sr": 223,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Count Complete Tree Nodes",
+    "link": "https://leetcode.com/problems/count-complete-tree-nodes/",
+    "stars": 4
+  },
+  {
+    "sr": 224,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Diameter of Binary Tree",
+    "link": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 225,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Tree Properties & Dimensions",
+    "title": "Balanced Binary Tree",
+    "link": "https://leetcode.com/problems/balanced-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 226,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Path Sum I",
+    "link": "https://leetcode.com/problems/path-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 227,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Path Sum II",
+    "link": "https://leetcode.com/problems/path-sum-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 228,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Sum Root to Leaf Numbers",
+    "link": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+    "stars": 4
+  },
+  {
+    "sr": 229,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Maximum Difference Between Node and Ancestor",
+    "link": "https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/",
+    "stars": 4
+  },
+  {
+    "sr": 230,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 231,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Binary Tree Maximum Path Sum",
+    "link": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+    "stars": 5
+  },
+  {
+    "sr": 232,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Paths, Sums & LCA",
+    "title": "Path Sum III",
+    "link": "https://leetcode.com/problems/path-sum-iii/",
+    "stars": 5
+  },
+  {
+    "sr": 233,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Graph-Like Traversals in Trees",
+    "title": "Minimum time taken to burn the BT",
+    "link": "https://www.geeksforgeeks.org/problems/burning-tree/1",
+    "stars": 4
+  },
+  {
+    "sr": 234,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Graph-Like Traversals in Trees",
+    "title": "All Nodes Distance K in Binary Tree",
+    "link": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 235,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Graph-Like Traversals in Trees",
+    "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+    "link": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/description/",
+    "stars": 5
+  },
+  {
+    "sr": 236,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Structural Modifications & Construction",
+    "title": "Merge Two Binary Trees",
+    "link": "https://leetcode.com/problems/merge-two-binary-trees/",
+    "stars": 3
+  },
+  {
+    "sr": 237,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Structural Modifications & Construction",
+    "title": "Children Sum Property in a Binary Tree",
+    "link": "https://www.geeksforgeeks.org/problems/children-sum-parent/1",
+    "stars": 3
+  },
+  {
+    "sr": 238,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Structural Modifications & Construction",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "link": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+    "stars": 5
+  },
+  {
+    "sr": 239,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Structural Modifications & Construction",
+    "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+    "link": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+    "stars": 4
+  },
+  {
+    "sr": 240,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Structural Modifications & Construction",
+    "title": "Flatten Binary Tree to Linked List",
+    "link": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+    "stars": 4
+  },
+  {
+    "sr": 241,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Trees",
+    "subtopic": "Structural Modifications & Construction",
+    "title": "Serialize and Deserialize Binary Tree",
+    "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 242,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Search in a Binary Search Tree",
+    "link": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+    "stars": 2
+  },
+  {
+    "sr": 243,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Find Minimum/Maximum in BST",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-element-in-bst/1",
+    "stars": 2
+  },
+  {
+    "sr": 244,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Insert into a Binary Search Tree",
+    "link": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+    "stars": 3
+  },
+  {
+    "sr": 245,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Floor and Ceil in a BST",
+    "link": "https://www.geeksforgeeks.org/problems/implementing-ceil-in-bst/1",
+    "stars": 3
+  },
+  {
+    "sr": 246,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Inorder Successor in BST",
+    "link": "https://www.geeksforgeeks.org/problems/inorder-successor-in-bst/1",
+    "stars": 4
+  },
+  {
+    "sr": 247,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+    "stars": 4
+  },
+  {
+    "sr": 248,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Validate Binary Search Tree",
+    "link": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 249,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Core Properties & Search",
+    "title": "Kth Smallest Element in a BST",
+    "link": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+    "stars": 5
+  },
+  {
+    "sr": 250,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Standard Modifications & Deletions",
+    "title": "Delete Node in a BST",
+    "link": "https://leetcode.com/problems/delete-node-in-a-bst/",
+    "stars": 4
+  },
+  {
+    "sr": 251,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Standard Modifications & Deletions",
+    "title": "Two Sum IV - Input is a BST",
+    "link": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+    "stars": 5
+  },
+  {
+    "sr": 252,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Construction & Advanced Operations",
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "link": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
+    "stars": 3
+  },
+  {
+    "sr": 253,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Construction & Advanced Operations",
+    "title": "Construct BST from Preorder Traversal",
+    "link": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+    "stars": 4
+  },
+  {
+    "sr": 254,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Construction & Advanced Operations",
+    "title": "Balance a Binary Search Tree",
+    "link": "https://leetcode.com/problems/balance-a-binary-search-tree/",
+    "stars": 4
+  },
+  {
+    "sr": 255,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Construction & Advanced Operations",
+    "title": "Merge Two Balanced Binary Search Trees",
+    "link": "https://www.geeksforgeeks.org/problems/merge-two-bst-s/1",
+    "stars": 4
+  },
+  {
+    "sr": 256,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Construction & Advanced Operations",
+    "title": "Recover Binary Search Tree",
+    "link": "https://leetcode.com/problems/recover-binary-search-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 257,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Binary Search Trees",
+    "subtopic": "Construction & Advanced Operations",
+    "title": "Largest BST in a Binary Tree",
+    "link": "https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/",
+    "stars": 5
+  },
+  {
+    "sr": 258,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Implementation & String Search",
+    "title": "Implement Trie (Prefix Tree)",
+    "link": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+    "stars": 4
+  },
+  {
+    "sr": 259,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Implementation & String Search",
+    "title": "Design Add and Search Words Data Structure",
+    "link": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+    "stars": 4
+  },
+  {
+    "sr": 260,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Implementation & String Search",
+    "title": "Longest Word with All Prefixes",
+    "link": "https://www.geeksforgeeks.org/problems/find-the-longest-string--170645/1",
+    "stars": 4
+  },
+  {
+    "sr": 261,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Implementation & String Search",
+    "title": "Number of Distinct Substrings in a String",
+    "link": "https://www.geeksforgeeks.org/problems/count-of-distinct-substrings/1",
+    "stars": 4
+  },
+  {
+    "sr": 262,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Implementation & String Search",
+    "title": "Word Search II",
+    "link": "https://leetcode.com/problems/word-search-ii/",
+    "stars": 5
+  },
+  {
+    "sr": 263,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Bitwise Tries (Advanced)",
+    "title": "Maximum XOR of Two Numbers in an Array",
+    "link": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+    "stars": 5
+  },
+  {
+    "sr": 264,
+    "phase": "PHASE 6 - HIERARCHIAL DATA STRUCTURES",
+    "topic": "Tries",
+    "subtopic": "Bitwise Tries (Advanced)",
+    "title": "Maximum XOR With an Element From Array",
+    "link": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+    "stars": 5
+  },
+  {
+    "sr": 265,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Contains Duplicate",
+    "link": "https://leetcode.com/problems/contains-duplicate/",
+    "stars": 1
+  },
+  {
+    "sr": 266,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Valid Anagram (Hashmap Approach)",
+    "link": "https://leetcode.com/problems/valid-anagram/",
+    "stars": 1
+  },
+  {
+    "sr": 267,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Unique Number of Occurrences",
+    "link": "https://leetcode.com/problems/unique-number-of-occurrences/",
+    "stars": 1
+  },
+  {
+    "sr": 268,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Find distinct elements / Find the Frequency",
+    "link": "https://www.geeksforgeeks.org/problems/find-distinct-elements--130928/1",
+    "stars": 1
+  },
+  {
+    "sr": 269,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Two Sum",
+    "link": "https://leetcode.com/problems/two-sum/",
+    "stars": 2
+  },
+  {
+    "sr": 270,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Intersection of Two Arrays",
+    "link": "https://leetcode.com/problems/intersection-of-two-arrays/",
+    "stars": 2
+  },
+  {
+    "sr": 271,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Count Number of Pairs With Absolute Difference K",
+    "link": "https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/",
+    "stars": 2
+  },
+  {
+    "sr": 272,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Hashmap Fundamentals",
+    "title": "Design HashMap",
+    "link": "https://leetcode.com/problems/design-hashmap/",
+    "stars": 3
+  },
+  {
+    "sr": 273,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Group Anagrams",
+    "link": "https://leetcode.com/problems/group-anagrams/",
+    "stars": 3
+  },
+  {
+    "sr": 274,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Longest Consecutive Sequence",
+    "link": "https://leetcode.com/problems/longest-consecutive-sequence/",
+    "stars": 3
+  },
+  {
+    "sr": 275,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Subarray Sum Equals K",
+    "link": "https://leetcode.com/problems/subarray-sum-equals-k/",
+    "stars": 3
+  },
+  {
+    "sr": 276,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Contiguous Array / Largest subarray with 0 sum",
+    "link": "https://leetcode.com/problems/contiguous-array/",
+    "stars": 3
+  },
+  {
+    "sr": 277,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Count subarrays with given XOR",
+    "link": "https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1",
+    "stars": 3
+  },
+  {
+    "sr": 278,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Subarray Sums Divisible by K",
+    "link": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+    "stars": 3
+  },
+  {
+    "sr": 279,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Intermediate Hashmap Problems",
+    "title": "Continuous Subarray Sum",
+    "link": "https://leetcode.com/problems/continuous-subarray-sum/description/",
+    "stars": 3
+  },
+  {
+    "sr": 280,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Advanced / Multi Concept",
+    "title": "Maximum Size Subarray Sum Equals k",
+    "link": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1",
+    "stars": 3
+  },
+  {
+    "sr": 281,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Advanced / Multi Concept",
+    "title": "Top K Frequent Elements",
+    "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "stars": 3
+  },
+  {
+    "sr": 282,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Advanced / Multi Concept",
+    "title": "LRU Cache (Least Recently Used)",
+    "link": "https://leetcode.com/problems/lru-cache/",
+    "stars": 4
+  },
+  {
+    "sr": 283,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Hashmaps",
+    "subtopic": "Advanced / Multi Concept",
+    "title": "LFU Cache (Least Frequently Used)",
+    "link": "https://leetcode.com/problems/lfu-cache/",
+    "stars": 5
+  },
+  {
+    "sr": 284,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Heap Fundamentals",
+    "title": "Check if an array represents a min heap",
+    "link": "https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1",
+    "stars": 2
+  },
+  {
+    "sr": 285,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Heap Fundamentals",
+    "title": "Convert Min Heap to Max Heap",
+    "link": "https://www.geeksforgeeks.org/problems/convert-min-heap-to-max-heap-1666385109/1",
+    "stars": 2
+  },
+  {
+    "sr": 286,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Heap Fundamentals",
+    "title": "Implement Min/Max Heap",
+    "link": "",
+    "stars": 3
+  },
+  {
+    "sr": 287,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "The Top-K Pattern",
+    "title": "Last Stone Weight",
+    "link": "https://leetcode.com/problems/last-stone-weight/",
+    "stars": 3
+  },
+  {
+    "sr": 288,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "The Top-K Pattern",
+    "title": "Kth Largest Element in an Array",
+    "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "stars": 4
+  },
+  {
+    "sr": 289,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "The Top-K Pattern",
+    "title": "K Closest Points to Origin",
+    "link": "https://leetcode.com/problems/k-closest-points-to-origin/",
+    "stars": 4
+  },
+  {
+    "sr": 290,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "The Top-K Pattern",
+    "title": "Sort a K Sorted Array / Nearly Sorted Algorithm",
+    "link": "https://www.geeksforgeeks.org/problems/nearly-sorted-1587115620/1",
+    "stars": 4
+  },
+  {
+    "sr": 291,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "The Top-K Pattern",
+    "title": "Top K Frequent Elements (Heap Approach)",
+    "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "stars": 4
+  },
+  {
+    "sr": 292,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Merging & Combinations",
+    "title": "Minimum Cost of Ropes",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1",
+    "stars": 4
+  },
+  {
+    "sr": 293,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Merging & Combinations",
+    "title": "Merge K Sorted Lists",
+    "link": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "stars": 5
+  },
+  {
+    "sr": 294,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Merging & Combinations",
+    "title": "Kth Smallest Element in a Sorted Matrix",
+    "link": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+    "stars": 4
+  },
+  {
+    "sr": 295,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Advanced / Two-Heaps / Scheduling",
+    "title": "Task Scheduler",
+    "link": "https://leetcode.com/problems/task-scheduler/",
+    "stars": 5
+  },
+  {
+    "sr": 296,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Advanced / Two-Heaps / Scheduling",
+    "title": "Reorganize String",
+    "link": "https://leetcode.com/problems/reorganize-string/",
+    "stars": 5
+  },
+  {
+    "sr": 297,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Advanced / Two-Heaps / Scheduling",
+    "title": "Minimum Number of Refueling Stops",
+    "link": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+    "stars": 5
+  },
+  {
+    "sr": 298,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Heaps / Priority Queues",
+    "subtopic": "Advanced / Two-Heaps / Scheduling",
+    "title": "Find Median from Data Stream",
+    "link": "https://leetcode.com/problems/find-median-from-data-stream/",
+    "stars": 5
+  },
+  {
+    "sr": 299,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Running Sum of 1D Array",
+    "link": "https://leetcode.com/problems/running-sum-of-1d-array/description/",
+    "stars": 1
+  },
+  {
+    "sr": 300,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Find the Highest Altitude",
+    "link": "https://leetcode.com/problems/range-sum-query-immutable/description/",
+    "stars": 2
+  },
+  {
+    "sr": 301,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Find Pivot Index",
+    "link": "https://leetcode.com/problems/find-pivot-index/",
+    "stars": 2
+  },
+  {
+    "sr": 302,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Range Sum Query - Immutable",
+    "link": "https://leetcode.com/problems/range-sum-query-immutable/",
+    "stars": 2
+  },
+  {
+    "sr": 303,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Product of Array Except Self",
+    "link": "https://leetcode.com/problems/product-of-array-except-self/",
+    "stars": 3
+  },
+  {
+    "sr": 304,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Corporate Flight Bookings",
+    "link": "https://leetcode.com/problems/corporate-flight-bookings/description/",
+    "stars": 4
+  },
+  {
+    "sr": 305,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "1d Prefix Sum",
+    "title": "Trapping Rain Water (Prefix Max / Min)",
+    "link": "https://leetcode.com/problems/trapping-rain-water/",
+    "stars": 4
+  },
+  {
+    "sr": 306,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "2d Prefix Sum",
+    "title": "Range Sum Query 2D - Immutable",
+    "link": "https://leetcode.com/problems/range-sum-query-2d-immutable/description/",
+    "stars": 3
+  },
+  {
+    "sr": 307,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "2d Prefix Sum",
+    "title": "Matrix Block Sum",
+    "link": "https://leetcode.com/problems/matrix-block-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 308,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Prefix Sum",
+    "subtopic": "2d Prefix Sum",
+    "title": "Maximum Sum of a 2D Subgrid of size K x K",
+    "link": "https://www.geeksforgeeks.org/problems/coins-of-geekland--141631/1",
+    "stars": 4
+  },
+  {
+    "sr": 309,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Two Pointers Basics",
+    "title": "Move Zeroes (Two Pointer Intution)",
+    "link": "https://leetcode.com/problems/move-zeroes/",
+    "stars": 1
+  },
+  {
+    "sr": 310,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Two Pointers Basics",
+    "title": "Valid Palindrome (Two Pointers)",
+    "link": "https://leetcode.com/problems/valid-palindrome/",
+    "stars": 1
+  },
+  {
+    "sr": 311,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Two Pointers Basics",
+    "title": "Two Sum II - Input Array Is Sorted",
+    "link": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/",
+    "stars": 2
+  },
+  {
+    "sr": 312,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Two Pointers Basics",
+    "title": "Sort Colors (Dutch National Flag)",
+    "link": "https://leetcode.com/problems/sort-colors/",
+    "stars": 2
+  },
+  {
+    "sr": 313,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Two Pointers Basics",
+    "title": "Container With Most Water",
+    "link": "https://leetcode.com/problems/container-with-most-water/",
+    "stars": 3
+  },
+  {
+    "sr": 314,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Two Pointers Basics",
+    "title": "3Sum",
+    "link": "https://leetcode.com/problems/3sum/",
+    "stars": 3
+  },
+  {
+    "sr": 315,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Fixed Size Slding Window",
+    "title": "Maximum Average Subarray I",
+    "link": "https://leetcode.com/problems/maximum-average-subarray-i/",
+    "stars": 2
+  },
+  {
+    "sr": 316,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Fixed Size Slding Window",
+    "title": "Max Sum Subarray of size K",
+    "link": "https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/",
+    "stars": 2
+  },
+  {
+    "sr": 317,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Fixed Size Slding Window",
+    "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
+    "link": "https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/",
+    "stars": 2
+  },
+  {
+    "sr": 318,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Fixed Size Slding Window",
+    "title": "Minimum Consecutive Cards to Pick Up",
+    "link": "https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/",
+    "stars": 2
+  },
+  {
+    "sr": 319,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Fixed Size Slding Window",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "link": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+    "stars": 3
+  },
+  {
+    "sr": 320,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Find All Anagrams in a String",
+    "link": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+    "stars": 3
+  },
+  {
+    "sr": 321,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Permutation in String",
+    "link": "https://leetcode.com/problems/permutation-in-string/",
+    "stars": 3
+  },
+  {
+    "sr": 322,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Minimum Size Subarray Sum",
+    "link": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 323,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Longest Substring Without Repeating Characters",
+    "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "stars": 3
+  },
+  {
+    "sr": 324,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Longest Repeating Character Replacement",
+    "link": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+    "stars": 3
+  },
+  {
+    "sr": 325,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Max Consecutive Ones III",
+    "link": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+    "stars": 3
+  },
+  {
+    "sr": 326,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Fruit Into Baskets",
+    "link": "https://leetcode.com/problems/fruit-into-baskets/",
+    "stars": 3
+  },
+  {
+    "sr": 327,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Maximum Erasure Value",
+    "link": "https://leetcode.com/problems/maximum-erasure-value/",
+    "stars": 3
+  },
+  {
+    "sr": 328,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Variable Size Sliding Window",
+    "title": "Number of Substrings Containing All Three Characters",
+    "link": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+    "stars": 3
+  },
+  {
+    "sr": 329,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Advanced Sliding Window / Counting / Atmost K",
+    "title": "Binary Subarrays With Sum",
+    "link": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 330,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Advanced Sliding Window / Counting / Atmost K",
+    "title": "Count Number of Nice Subarrays",
+    "link": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+    "stars": 3
+  },
+  {
+    "sr": 331,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Advanced Sliding Window / Counting / Atmost K",
+    "title": "Subarrays with K Different Integers",
+    "link": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+    "stars": 4
+  },
+  {
+    "sr": 332,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Advanced Sliding Window / Counting / Atmost K",
+    "title": "Minimum Window Subsequence",
+    "link": "https://leetcode.com/problems/minimum-window-subsequence/",
+    "stars": 4
+  },
+  {
+    "sr": 333,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Two Pointers & Sliding Window",
+    "subtopic": "Advanced Sliding Window / Counting / Atmost K",
+    "title": "Minimum Window Substring",
+    "link": "https://leetcode.com/problems/minimum-window-substring/",
+    "stars": 5
+  },
+  {
+    "sr": 334,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Basics & Properties",
+    "title": "K-th Bit is Set or Not",
+    "link": "https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1",
+    "stars": 1
+  },
+  {
+    "sr": 335,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Basics & Properties",
+    "title": "Check if a Number is Odd or Not",
+    "link": "https://www.geeksforgeeks.org/problems/odd-or-even3618/1",
+    "stars": 1
+  },
+  {
+    "sr": 336,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Basics & Properties",
+    "title": "Check If Number Power of 2 or Not",
+    "link": "https://leetcode.com/problems/power-of-two/",
+    "stars": 2
+  },
+  {
+    "sr": 337,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Basics & Properties",
+    "title": "Number Of Even and Odd Bits",
+    "link": "https://leetcode.com/problems/number-of-even-and-odd-bits/description/",
+    "stars": 2
+  },
+  {
+    "sr": 338,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Basics & Properties",
+    "title": "Minimum Bit Flips To Convert Number",
+    "link": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+    "stars": 3
+  },
+  {
+    "sr": 339,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "XOR Tricks",
+    "title": "Swap Two Numbers (XOR Trick)",
+    "link": "https://www.geeksforgeeks.org/problems/swap-two-numbers3844/1",
+    "stars": 2
+  },
+  {
+    "sr": 340,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "XOR Tricks",
+    "title": "Single Number I",
+    "link": "https://leetcode.com/problems/single-number/description/",
+    "stars": 2
+  },
+  {
+    "sr": 341,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "XOR Tricks",
+    "title": "Is Binary Number Multiple of 3",
+    "link": "https://www.geeksforgeeks.org/problems/is-binary-number-multiple-of-30654/1?page=1&category=Bit%20Magic&sortBy=submissions",
+    "stars": 2
+  },
+  {
+    "sr": 342,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "XOR Tricks",
+    "title": "Find the repeating and missing number",
+    "link": "https://leetcode.com/problems/find-missing-and-repeated-values/",
+    "stars": 3
+  },
+  {
+    "sr": 343,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "XOR Tricks",
+    "title": "Single Number II",
+    "link": "https://leetcode.com/problems/single-number-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 344,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "XOR Tricks",
+    "title": "Single Number III",
+    "link": "https://leetcode.com/problems/single-number-iii/description/",
+    "stars": 5
+  },
+  {
+    "sr": 345,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Counting & Advanced",
+    "title": "Count Set Bits From 1 to N",
+    "link": "https://www.geeksforgeeks.org/problems/count-total-set-bits-1587115620/1?page=1&category=Bit%20Magic&sortBy=submissions",
+    "stars": 4
+  },
+  {
+    "sr": 346,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Counting & Advanced",
+    "title": "Bleak Numbers",
+    "link": "https://www.geeksforgeeks.org/problems/bleak-numbers1552/1?page=6&category=Bit%20Magic&sortBy=difficulty",
+    "stars": 4
+  },
+  {
+    "sr": 347,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Counting & Advanced",
+    "title": "Minimum Xor Pair",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-xor-value-pair/1",
+    "stars": 4
+  },
+  {
+    "sr": 348,
+    "phase": "PHASE 7 : CORE DATA STRUCTURES AND TECHNIQUES",
+    "topic": "Bit Manipulation",
+    "subtopic": "Bit Counting & Advanced",
+    "title": "Divide Two Integers (Bit Shifting)",
+    "link": "https://leetcode.com/problems/divide-two-integers/description/",
+    "stars": 4
+  },
+  {
+    "sr": 349,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Basics & Array Manipulation",
+    "title": "Assign Cookies",
+    "link": "https://leetcode.com/problems/assign-cookies/",
+    "stars": 1
+  },
+  {
+    "sr": 350,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Basics & Array Manipulation",
+    "title": "Lemonade Change",
+    "link": "https://leetcode.com/problems/lemonade-change/",
+    "stars": 2
+  },
+  {
+    "sr": 351,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Basics & Array Manipulation",
+    "title": "Maximize Sum of Array After K Negations",
+    "link": "https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/",
+    "stars": 2
+  },
+  {
+    "sr": 352,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Basics & Array Manipulation",
+    "title": "Shortest Job First",
+    "link": "https://www.geeksforgeeks.org/problems/shortest-job-first/1",
+    "stars": 2
+  },
+  {
+    "sr": 353,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Basics & Array Manipulation",
+    "title": "Activity Selection / N Meetings in One Room",
+    "link": "https://www.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1",
+    "stars": 2
+  },
+  {
+    "sr": 354,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Merge Intervals (Greedy View)",
+    "link": "https://leetcode.com/problems/merge-intervals/",
+    "stars": 3
+  },
+  {
+    "sr": 355,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Insert Interval",
+    "link": "https://leetcode.com/problems/insert-interval/",
+    "stars": 3
+  },
+  {
+    "sr": 356,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Non-overlapping Intervals",
+    "link": "https://leetcode.com/problems/non-overlapping-intervals/",
+    "stars": 3
+  },
+  {
+    "sr": 357,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Minimum Number of Arrows to Burst Balloons",
+    "link": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+    "stars": 3
+  },
+  {
+    "sr": 358,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Job Sequencing Problem",
+    "link": "https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1",
+    "stars": 3
+  },
+  {
+    "sr": 359,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Minimum Platforms required for a railway",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1",
+    "stars": 3
+  },
+  {
+    "sr": 360,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Maximum Meetings in One Room",
+    "link": "https://www.geeksforgeeks.org/problems/maximum-meetings-in-one-room/1",
+    "stars": 3
+  },
+  {
+    "sr": 361,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Intervals & Scheduling",
+    "title": "Task Scheduler (Greedy Approach)",
+    "link": "https://leetcode.com/problems/task-scheduler/",
+    "stars": 3
+  },
+  {
+    "sr": 362,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Array & Jump Greedy",
+    "title": "Jump Game",
+    "link": "https://leetcode.com/problems/jump-game/",
+    "stars": 3
+  },
+  {
+    "sr": 363,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Array & Jump Greedy",
+    "title": "Valid Parenthesis String",
+    "link": "https://leetcode.com/problems/valid-parenthesis-string/",
+    "stars": 3
+  },
+  {
+    "sr": 364,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Array & Jump Greedy",
+    "title": "Gas Station",
+    "link": "https://leetcode.com/problems/gas-station/",
+    "stars": 3
+  },
+  {
+    "sr": 365,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Array & Jump Greedy",
+    "title": "Jump Game II",
+    "link": "https://leetcode.com/problems/jump-game-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 366,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Advanced Greedy",
+    "title": "Minimize the Heights II",
+    "link": "https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1",
+    "stars": 4
+  },
+  {
+    "sr": 367,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Advanced Greedy",
+    "title": "Candy",
+    "link": "https://leetcode.com/problems/candy/description/",
+    "stars": 4
+  },
+  {
+    "sr": 368,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Advanced Greedy",
+    "title": "Huffman Decoding / Coding",
+    "link": "https://www.geeksforgeeks.org/problems/huffman-encoding3345/1",
+    "stars": 4
+  },
+  {
+    "sr": 369,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Advanced Greedy",
+    "title": "Minimum Number of Taps to Open to Water a Garden",
+    "link": "https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/",
+    "stars": 4
+  },
+  {
+    "sr": 370,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Greedy",
+    "subtopic": "Advanced Greedy",
+    "title": "Course Schedule III",
+    "link": "https://leetcode.com/problems/course-schedule-iii/",
+    "stars": 5
+  },
+  {
+    "sr": 371,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Graphs Fundamentals & Traversals",
+    "title": "BFS of Graph",
+    "link": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+    "stars": 1
+  },
+  {
+    "sr": 372,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Graphs Fundamentals & Traversals",
+    "title": "DFS of Graph",
+    "link": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+    "stars": 1
+  },
+  {
+    "sr": 373,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Graphs Fundamentals & Traversals",
+    "title": "Find if Path Exists in Graph",
+    "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+    "stars": 2
+  },
+  {
+    "sr": 374,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Graphs Fundamentals & Traversals",
+    "title": "Number of Provinces",
+    "link": "https://leetcode.com/problems/number-of-provinces/",
+    "stars": 2
+  },
+  {
+    "sr": 375,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Graphs Fundamentals & Traversals",
+    "title": "Clone Graph",
+    "link": "https://leetcode.com/problems/clone-graph/",
+    "stars": 3
+  },
+  {
+    "sr": 376,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Graphs Fundamentals & Traversals",
+    "title": "Is Graph Bipartite?",
+    "link": "https://leetcode.com/problems/is-graph-bipartite/",
+    "stars": 3
+  },
+  {
+    "sr": 377,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Flood Fill",
+    "link": "https://leetcode.com/problems/flood-fill/",
+    "stars": 2
+  },
+  {
+    "sr": 378,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Max Area of Island",
+    "link": "https://leetcode.com/problems/max-area-of-island/",
+    "stars": 2
+  },
+  {
+    "sr": 379,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Number of Islands",
+    "link": "https://leetcode.com/problems/number-of-islands/",
+    "stars": 3
+  },
+  {
+    "sr": 380,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Rotting Oranges",
+    "link": "https://leetcode.com/problems/rotting-oranges/",
+    "stars": 3
+  },
+  {
+    "sr": 381,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "01 Matrix / Distance of nearest cell having 1",
+    "link": "https://www.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1",
+    "stars": 3
+  },
+  {
+    "sr": 382,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Surrounded Regions",
+    "link": "https://leetcode.com/problems/surrounded-regions/",
+    "stars": 3
+  },
+  {
+    "sr": 383,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Number of Enclaves",
+    "link": "https://leetcode.com/problems/number-of-enclaves/",
+    "stars": 3
+  },
+  {
+    "sr": 384,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Shortest Path in Binary Matrix",
+    "link": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "stars": 3
+  },
+  {
+    "sr": 385,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Swim in Rising Water",
+    "link": "https://leetcode.com/problems/swim-in-rising-water/",
+    "stars": 4
+  },
+  {
+    "sr": 386,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Matrix / Grid BFS Problems",
+    "title": "Making A Large Island",
+    "link": "https://leetcode.com/problems/making-a-large-island/description/",
+    "stars": 4
+  },
+  {
+    "sr": 387,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Cycle Detection",
+    "title": "Cycle Detection in Undirected Graph",
+    "link": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
+    "stars": 2
+  },
+  {
+    "sr": 388,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Cycle Detection",
+    "title": "Detect Cycle in a Directed Graph",
+    "link": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
+    "stars": 3
+  },
+  {
+    "sr": 389,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Cycle Detection",
+    "title": "Find Eventual Safe States",
+    "link": "https://leetcode.com/problems/find-eventual-safe-states/",
+    "stars": 3
+  },
+  {
+    "sr": 390,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Topological Sorting (Kahn's Algorithm)",
+    "title": "Topological Sort",
+    "link": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+    "stars": 2
+  },
+  {
+    "sr": 391,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Topological Sorting (Kahn's Algorithm)",
+    "title": "Course Schedule",
+    "link": "https://leetcode.com/problems/course-schedule/",
+    "stars": 3
+  },
+  {
+    "sr": 392,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Topological Sorting (Kahn's Algorithm)",
+    "title": "Course Schedule II",
+    "link": "https://leetcode.com/problems/course-schedule-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 393,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Topological Sorting (Kahn's Algorithm)",
+    "title": "Alien Dictionary",
+    "link": "https://www.geeksforgeeks.org/problems/alien-dictionary/1",
+    "stars": 4
+  },
+  {
+    "sr": 394,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Topological Sorting (Kahn's Algorithm)",
+    "title": "Parallel Courses III",
+    "link": "https://leetcode.com/problems/parallel-courses-iii/",
+    "stars": 4
+  },
+  {
+    "sr": 395,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Shortest Path in Undirected Graph (Unit Weights)",
+    "link": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1",
+    "stars": 2
+  },
+  {
+    "sr": 396,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Shortest Path in DAG",
+    "link": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph/1",
+    "stars": 2
+  },
+  {
+    "sr": 397,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Dijkstra's Algorithm",
+    "link": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+    "stars": 3
+  },
+  {
+    "sr": 398,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Network Delay Time",
+    "link": "https://leetcode.com/problems/network-delay-time/",
+    "stars": 3
+  },
+  {
+    "sr": 399,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Path With Minimum Effort",
+    "link": "https://leetcode.com/problems/path-with-minimum-effort/",
+    "stars": 3
+  },
+  {
+    "sr": 400,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Cheapest Flights Within K Stops",
+    "link": "https://leetcode.com/problems/cheapest-flights-within-k-stops/description/",
+    "stars": 3
+  },
+  {
+    "sr": 401,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Path with Maximum Probability",
+    "link": "https://leetcode.com/problems/path-with-maximum-probability/",
+    "stars": 3
+  },
+  {
+    "sr": 402,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Bellman-Ford Algorithm",
+    "link": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1",
+    "stars": 3
+  },
+  {
+    "sr": 403,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Floyd Warshall Algorithm",
+    "link": "https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1",
+    "stars": 3
+  },
+  {
+    "sr": 404,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Find the City With the Smallest Number of Neighbors",
+    "link": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+    "stars": 3
+  },
+  {
+    "sr": 405,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Minimum Multiplications to Reach End",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1",
+    "stars": 3
+  },
+  {
+    "sr": 406,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall)",
+    "title": "Number of Ways to Arrive at Destination",
+    "link": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+    "stars": 3
+  },
+  {
+    "sr": 407,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Minimum Spanning Tree (MST)",
+    "title": "Minimum Spanning Tree",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1",
+    "stars": 2
+  },
+  {
+    "sr": 408,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Minimum Spanning Tree (MST)",
+    "title": "Prim's Algorithm",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1",
+    "stars": 3
+  },
+  {
+    "sr": 409,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Minimum Spanning Tree (MST)",
+    "title": "Min Cost to Connect All Points (Kruskal)",
+    "link": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+    "stars": 3
+  },
+  {
+    "sr": 410,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Disjoint Set",
+    "link": "https://www.geeksforgeeks.org/problems/disjoint-set-union-find/1",
+    "stars": 2
+  },
+  {
+    "sr": 411,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Number of Operations to Make Network Connected",
+    "link": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+    "stars": 3
+  },
+  {
+    "sr": 412,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Accounts Merge",
+    "link": "https://leetcode.com/problems/accounts-merge/",
+    "stars": 3
+  },
+  {
+    "sr": 413,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Most Stones Removed with Same Row or Column",
+    "link": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+    "stars": 3
+  },
+  {
+    "sr": 414,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Redundant Connection",
+    "link": "https://leetcode.com/problems/redundant-connection/",
+    "stars": 3
+  },
+  {
+    "sr": 415,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Evaluate Division",
+    "link": "https://leetcode.com/problems/evaluate-division/description/",
+    "stars": 4
+  },
+  {
+    "sr": 416,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Disjoint Set Union (DSU) / Union Find",
+    "title": "Number of Islands II",
+    "link": "https://leetcode.com/problems/number-of-islands-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 417,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Bridges, Articulation Points & Strongly Connected Components",
+    "title": "Kosaraju's Algorithm",
+    "link": "",
+    "stars": 4
+  },
+  {
+    "sr": 418,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Bridges, Articulation Points & Strongly Connected Components",
+    "title": "Tarjan's Algorithm / Bridges in Graph",
+    "link": "https://www.geeksforgeeks.org/problems/bridge-edge-in-graph/1",
+    "stars": 4
+  },
+  {
+    "sr": 419,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Bridges, Articulation Points & Strongly Connected Components",
+    "title": "Articulation Point in Graph",
+    "link": "https://www.geeksforgeeks.org/problems/articulation-point-1/1",
+    "stars": 4
+  },
+  {
+    "sr": 420,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Bridges, Articulation Points & Strongly Connected Components",
+    "title": "Critical Connections in a Network",
+    "link": "https://leetcode.com/problems/critical-connections-in-a-network/",
+    "stars": 4
+  },
+  {
+    "sr": 421,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Advanced Graphs Problems",
+    "title": "Snake and Ladder Problem",
+    "link": "https://leetcode.com/problems/snakes-and-ladders/",
+    "stars": 3
+  },
+  {
+    "sr": 422,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Advanced Graphs Problems",
+    "title": "Word Ladder",
+    "link": "https://leetcode.com/problems/word-ladder/",
+    "stars": 4
+  },
+  {
+    "sr": 423,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Advanced Graphs Problems",
+    "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+    "link": "https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/",
+    "stars": 4
+  },
+  {
+    "sr": 424,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Advanced Graphs Problems",
+    "title": "Word Ladder II",
+    "link": "https://leetcode.com/problems/word-ladder-ii/",
+    "stars": 5
+  },
+  {
+    "sr": 425,
+    "phase": "PHASE 8 : STANDARD ALGORITHMS",
+    "topic": "Graphs",
+    "subtopic": "Advanced Graphs Problems",
+    "title": "Escape the Spreading Fire",
+    "link": "https://leetcode.com/problems/escape-the-spreading-fire/",
+    "stars": 5
+  },
+  {
+    "sr": 426,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Subsequence & Subset Fundamentals",
+    "title": "Check if subsequence with sum K Exists",
+    "link": "https://www.geeksforgeeks.org/problems/check-if-there-exists-a-subsequence-with-sum-k/1",
+    "stars": 2
+  },
+  {
+    "sr": 427,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Subsequence & Subset Fundamentals",
+    "title": "Count all subsequences with sum K",
+    "link": "",
+    "stars": 2
+  },
+  {
+    "sr": 428,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Subsequence & Subset Fundamentals",
+    "title": "Subsets / Power Set",
+    "link": "https://leetcode.com/problems/subsets/",
+    "stars": 3
+  },
+  {
+    "sr": 429,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Subsequence & Subset Fundamentals",
+    "title": "Subsets II (With Duplicates)",
+    "link": "https://leetcode.com/problems/subsets-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 430,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Subsequence & Subset Fundamentals",
+    "title": "Subset Sums",
+    "link": "https://www.geeksforgeeks.org/problems/subset-sums2234/1",
+    "stars": 3
+  },
+  {
+    "sr": 431,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Combinations",
+    "title": "Combination Sum I",
+    "link": "https://leetcode.com/problems/combination-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 432,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Combinations",
+    "title": "Combination Sum II",
+    "link": "https://leetcode.com/problems/combination-sum-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 433,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Combinations",
+    "title": "Combination Sum III",
+    "link": "https://leetcode.com/problems/combination-sum-iii/",
+    "stars": 3
+  },
+  {
+    "sr": 434,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Combinations",
+    "title": "N Digit numbers with digits in increasing order",
+    "link": "https://www.geeksforgeeks.org/problems/n-digit-numbers-with-digits-in-increasing-order5903/1",
+    "stars": 3
+  },
+  {
+    "sr": 435,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Permutations",
+    "title": "Permutations II (With Duplicates)",
+    "link": "https://leetcode.com/problems/permutations-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 436,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Permutations",
+    "title": "Letter Combinations of a Phone Number",
+    "link": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+    "stars": 3
+  },
+  {
+    "sr": 437,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Permutations",
+    "title": "Generate Parentheses",
+    "link": "https://leetcode.com/problems/generate-parentheses/",
+    "stars": 3
+  },
+  {
+    "sr": 438,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "String BackTracking",
+    "title": "Palindrome Partitioning",
+    "link": "https://leetcode.com/problems/palindrome-partitioning/",
+    "stars": 4
+  },
+  {
+    "sr": 439,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "String BackTracking",
+    "title": "Word Break",
+    "link": "https://leetcode.com/problems/word-break/",
+    "stars": 4
+  },
+  {
+    "sr": 440,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "String BackTracking",
+    "title": "Remove Invalid Parentheses",
+    "link": "https://leetcode.com/problems/remove-invalid-parentheses/",
+    "stars": 5
+  },
+  {
+    "sr": 441,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "String BackTracking",
+    "title": "Expression Add Operators",
+    "link": "https://leetcode.com/problems/expression-add-operators/",
+    "stars": 5
+  },
+  {
+    "sr": 442,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Grid & Maze Backtracking",
+    "title": "Rat in a Maze",
+    "link": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+    "stars": 4
+  },
+  {
+    "sr": 443,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Grid & Maze Backtracking",
+    "title": "Word Search",
+    "link": "https://leetcode.com/problems/word-search/",
+    "stars": 4
+  },
+  {
+    "sr": 444,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Grid & Maze Backtracking",
+    "title": "M-Coloring Problem",
+    "link": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
+    "stars": 4
+  },
+  {
+    "sr": 445,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Grid & Maze Backtracking",
+    "title": "N-Queens",
+    "link": "https://leetcode.com/problems/n-queens/",
+    "stars": 5
+  },
+  {
+    "sr": 446,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Grid & Maze Backtracking",
+    "title": "N-Queens II",
+    "link": "https://leetcode.com/problems/n-queens-ii/",
+    "stars": 5
+  },
+  {
+    "sr": 447,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Backtracking",
+    "subtopic": "Grid & Maze Backtracking",
+    "title": "Sudoku Solver",
+    "link": "https://leetcode.com/problems/sudoku-solver/",
+    "stars": 5
+  },
+  {
+    "sr": 448,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "Fibonacci Number",
+    "link": "https://leetcode.com/problems/fibonacci-number/",
+    "stars": 1
+  },
+  {
+    "sr": 449,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "Climbing Stairs",
+    "link": "https://leetcode.com/problems/climbing-stairs/",
+    "stars": 1
+  },
+  {
+    "sr": 450,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "Min Cost Climbing Stairs",
+    "link": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+    "stars": 2
+  },
+  {
+    "sr": 451,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "Frog Jump",
+    "link": "https://leetcode.com/problems/frog-jump/",
+    "stars": 2
+  },
+  {
+    "sr": 452,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "Frog Jump with K Distances",
+    "link": "https://leetcode.com/problems/frog-jump-ii/",
+    "stars": 2
+  },
+  {
+    "sr": 453,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "House Robber",
+    "link": "https://leetcode.com/problems/house-robber/",
+    "stars": 2
+  },
+  {
+    "sr": 454,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "House Robber II",
+    "link": "https://leetcode.com/problems/house-robber-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 455,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D DP (Intro to State & Transitions)",
+    "title": "Decode Ways",
+    "link": "https://leetcode.com/problems/decode-ways/",
+    "stars": 3
+  },
+  {
+    "sr": 456,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Unique Paths",
+    "link": "https://leetcode.com/problems/unique-paths/",
+    "stars": 2
+  },
+  {
+    "sr": 457,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Unique Paths II",
+    "link": "https://leetcode.com/problems/unique-paths-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 458,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Minimum Path Sum",
+    "link": "https://leetcode.com/problems/minimum-path-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 459,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Triangle",
+    "link": "https://leetcode.com/problems/triangle/",
+    "stars": 3
+  },
+  {
+    "sr": 460,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Minimum Falling Path Sum",
+    "link": "https://leetcode.com/problems/minimum-falling-path-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 461,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Dungeon Game",
+    "link": "https://leetcode.com/problems/dungeon-game/",
+    "stars": 4
+  },
+  {
+    "sr": 462,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "2D Grids & Paths",
+    "title": "Cherry Pickup II / Ninja and his Friends",
+    "link": "https://leetcode.com/problems/cherry-pickup-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 463,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Subset Sum Problem",
+    "link": "https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1",
+    "stars": 2
+  },
+  {
+    "sr": 464,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Partition Equal Subset Sum",
+    "link": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "stars": 3
+  },
+  {
+    "sr": 465,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Count Subsets with Sum K",
+    "link": "https://www.naukri.com/code360/problems/count-subsets-with-sum-k_3952532",
+    "stars": 3
+  },
+  {
+    "sr": 466,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Target Sum",
+    "link": "https://www.geeksforgeeks.org/problems/target-sum-1626326450/1",
+    "stars": 3
+  },
+  {
+    "sr": 467,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Count Partitions with Given Difference",
+    "link": "https://www.geeksforgeeks.org/problems/partitions-with-given-difference/1",
+    "stars": 3
+  },
+  {
+    "sr": 468,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "0/1 Knapsack Problem",
+    "link": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1",
+    "stars": 3
+  },
+  {
+    "sr": 469,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Partition Array Into Two Arrays to Minimize Sum Difference",
+    "link": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/",
+    "stars": 4
+  },
+  {
+    "sr": 470,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "0/1 Knapsack & Subsets",
+    "title": "Last Stone Weight II",
+    "link": "https://leetcode.com/problems/last-stone-weight-ii/",
+    "stars": 4
+  },
+  {
+    "sr": 471,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Unbounded Knapsack",
+    "title": "Rod Cutting Problem",
+    "link": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1",
+    "stars": 3
+  },
+  {
+    "sr": 472,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Unbounded Knapsack",
+    "title": "Coin Change",
+    "link": "https://leetcode.com/problems/coin-change/",
+    "stars": 3
+  },
+  {
+    "sr": 473,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Unbounded Knapsack",
+    "title": "Coin Change II",
+    "link": "https://leetcode.com/problems/coin-change-ii/",
+    "stars": 3
+  },
+  {
+    "sr": 474,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Unbounded Knapsack",
+    "title": "Perfect Squares",
+    "link": "https://leetcode.com/problems/perfect-squares/",
+    "stars": 3
+  },
+  {
+    "sr": 475,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Longest Common Subsequence",
+    "link": "https://leetcode.com/problems/longest-common-subsequence/",
+    "stars": 3
+  },
+  {
+    "sr": 476,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Print Longest Common Subsequence",
+    "link": "https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/1",
+    "stars": 3
+  },
+  {
+    "sr": 477,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Longest Common Substring",
+    "link": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1",
+    "stars": 3
+  },
+  {
+    "sr": 478,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Longest Palindromic Subsequence",
+    "link": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+    "stars": 3
+  },
+  {
+    "sr": 479,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Minimum Insertions to Make String Palindrome",
+    "link": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+    "stars": 3
+  },
+  {
+    "sr": 480,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Delete Operation for Two Strings",
+    "link": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+    "stars": 3
+  },
+  {
+    "sr": 481,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Shortest Common Supersequence",
+    "link": "https://leetcode.com/problems/shortest-common-supersequence/description/",
+    "stars": 4
+  },
+  {
+    "sr": 482,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Distinct Subsequences",
+    "link": "https://leetcode.com/problems/distinct-subsequences/",
+    "stars": 4
+  },
+  {
+    "sr": 483,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Edit Distance",
+    "link": "https://leetcode.com/problems/edit-distance/",
+    "stars": 4
+  },
+  {
+    "sr": 484,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Wildcard Matching",
+    "link": "https://leetcode.com/problems/wildcard-matching/",
+    "stars": 4
+  },
+  {
+    "sr": 485,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Strings (LCS & Edit Distance Patterns)",
+    "title": "Regular Expression Matching",
+    "link": "https://leetcode.com/problems/regular-expression-matching/",
+    "stars": 5
+  },
+  {
+    "sr": 486,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Stocks",
+    "title": "Best Time to Buy and Sell Stock",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "stars": 1
+  },
+  {
+    "sr": 487,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Stocks",
+    "title": "Best Time to Buy and Sell Stock II",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+    "stars": 2
+  },
+  {
+    "sr": 488,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Stocks",
+    "title": "Best Time to Buy and Sell Stock with Cooldown",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+    "stars": 2
+  },
+  {
+    "sr": 489,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Stocks",
+    "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+    "stars": 3
+  },
+  {
+    "sr": 490,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Stocks",
+    "title": "Best Time to Buy and Sell Stock III",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+    "stars": 4
+  },
+  {
+    "sr": 491,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "DP on Stocks",
+    "title": "Best Time to Buy and Sell Stock IV",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+    "stars": 4
+  },
+  {
+    "sr": 492,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Longest Increasing Subsequence",
+    "link": "https://leetcode.com/problems/longest-increasing-subsequence/",
+    "stars": 3
+  },
+  {
+    "sr": 493,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Print Longest Increasing Subsequence",
+    "link": "https://www.geeksforgeeks.org/problems/printing-longest-increasing-subsequence/1",
+    "stars": 3
+  },
+  {
+    "sr": 494,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Largest Divisible Subset",
+    "link": "https://leetcode.com/problems/largest-divisible-subset/",
+    "stars": 3
+  },
+  {
+    "sr": 495,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Longest String Chain",
+    "link": "https://leetcode.com/problems/longest-string-chain/",
+    "stars": 3
+  },
+  {
+    "sr": 496,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Longest Bitonic Subsequence",
+    "link": "https://www.geeksforgeeks.org/problems/longest-bitonic-subsequence0824/1",
+    "stars": 4
+  },
+  {
+    "sr": 497,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Number of Longest Increasing Subsequences",
+    "link": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/description/",
+    "stars": 4
+  },
+  {
+    "sr": 498,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Longest Increasing Subsequence (LIS)",
+    "title": "Russian Doll Envelopes",
+    "link": "https://leetcode.com/problems/russian-doll-envelopes/",
+    "stars": 5
+  },
+  {
+    "sr": 499,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Partition DP & Matrix Chain Multiplication (MCM)",
+    "title": "Matrix Chain Multiplication",
+    "link": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
+    "stars": 4
+  },
+  {
+    "sr": 500,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Partition DP & Matrix Chain Multiplication (MCM)",
+    "title": "Minimum Cost to Cut a Stick",
+    "link": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+    "stars": 4
+  },
+  {
+    "sr": 501,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Partition DP & Matrix Chain Multiplication (MCM)",
+    "title": "Burst Balloons",
+    "link": "https://leetcode.com/problems/burst-balloons/",
+    "stars": 5
+  },
+  {
+    "sr": 502,
+    "phase": "PHASE 9 : EXHAUSTIVE SEARCH & OPTIMISATION",
+    "topic": "Dynamic Programming",
+    "subtopic": "Partition DP & Matrix Chain Multiplication (MCM)",
+    "title": "Palindrome Partitioning II",
+    "link": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+    "stars": 5
+  }
+]

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>CodeStudio IDE — PrepAI</title>
+  <meta name="description"
+    content="LeetCode-style role-tailored coding assessment IDE with predefined function signatures, editable testcases, and hidden judge evaluation.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" type="image/png" href="../assets/logo-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+
+  <script src="../js/theme.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/coding.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/ace.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/ext-language_tools.js"></script>
+</head>
+
+<body class="coding-page-body">
+
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- Top LeetCode Workspace Header -->
+  <header class="coding-topbar">
+    <div class="topbar-left">
+      <a href="dashboard.html" class="brand-logo" aria-label="Back to Prep Hub">
+        <span class="brand-mark brand-mark-compact" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="8 7 3 12 8 17"></polyline>
+            <polyline points="16 7 21 12 16 17"></polyline>
+            <line x1="14" y1="5" x2="10" y2="19"></line>
+          </svg>
+        </span>
+        <span class="brand-wordmark brand-wordmark-compact">Prep<em>AI</em></span>
+      </a>
+      <div class="divider-v" aria-hidden="true"></div>
+
+      <button type="button" id="probListBtn" class="topbar-btn">
+        <i class="fa-solid fa-bars-staggered" aria-hidden="true"></i>
+        <span>Problem List</span>
+        <span class="prob-count-chip tabular-nums" id="probProgressChip">0 / 0</span>
+      </button>
+
+      <div class="nav-arrows" role="group" aria-label="Problem navigation">
+        <button type="button" id="prevProbBtn" class="arrow-btn" title="Previous problem" aria-label="Previous problem">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="nextProbBtn" class="arrow-btn" title="Next problem" aria-label="Next problem">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="shuffleProbBtn" class="arrow-btn" title="Random problem" aria-label="Random problem">
+          <i class="fa-solid fa-shuffle" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Center: LeetCode Run / Submit Command Cluster + Stopwatch -->
+    <div class="topbar-center">
+      <div class="lc-run-cluster" role="group" aria-label="Execution controls">
+        <button type="button" id="runCodeBtn" class="topbar-action-btn btn-run" title="Run samples (Ctrl+Enter)">
+          <i class="fa-solid fa-play" aria-hidden="true"></i>
+          <span>Run</span>
+        </button>
+        <button type="button" id="submitCodeBtn" class="topbar-action-btn btn-submit" title="Submit solution (Ctrl+Shift+Enter)">
+          <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+          <span>Submit</span>
+        </button>
+      </div>
+
+      <div class="lc-timer-chip" title="Session stopwatch">
+        <button type="button" id="timerToggleBtn" class="lc-timer-btn" aria-pressed="true" aria-label="Pause or resume stopwatch">
+          <i class="fa-solid fa-stopwatch" aria-hidden="true"></i>
+          <span id="stopwatchDisplay" class="tabular-nums">00:00</span>
+        </button>
+        <button type="button" id="timerResetBtn" class="lc-timer-reset" aria-label="Reset stopwatch" title="Reset timer">
+          <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <span class="role-badge-pill" id="topRoleBadge">
+        <i class="fa-solid fa-code-branch" aria-hidden="true"></i> Track: Software Engineer
+      </span>
+
+      <button type="button" id="zenModeBtn" class="topbar-btn" aria-pressed="false"
+        title="Toggle distraction-free Zen Mode">
+        <i class="fa-solid fa-expand" aria-hidden="true"></i> <span>Zen</span>
+      </button>
+
+      <button type="button" class="theme-toggle-btn theme-btn-compact" data-theme-toggle aria-label="Switch theme">
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+
+      <div class="divider-v" aria-hidden="true"></div>
+      <button type="button" id="logoutBtn" class="arrow-btn" title="Log out" aria-label="Log out">
+        <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="ide-main-container" id="mainContent">
+
+    <!-- VIEW 1 — START BRIEFING -->
+    <div id="startView" class="start-overlay">
+      <section class="glass-card text-center py-6 coding-start-card" aria-labelledby="codingStartHeading">
+        <div class="card-icon" aria-hidden="true">
+          <i class="fa-solid fa-terminal"></i>
+        </div>
+        <h1 id="codingStartHeading">CodeStudio Technical Assessment</h1>
+        <p class="coding-start-lead">
+          Solve role-matched algorithmic problems inside a LeetCode-style workspace with predefined
+          <code>Solution</code> methods, editable sample cases, and hidden judge evaluation.
+        </p>
+
+        <div class="rules-grid mb-6">
+          <div class="rule-box">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <span>Predefined Signatures</span>
+          </div>
+          <div class="rule-box">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            <span>Python 3 · C++17 · Java · JS</span>
+          </div>
+          <div class="rule-box">
+            <i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i>
+            <span>11+ Public &amp; Hidden Cases</span>
+          </div>
+        </div>
+
+        <div class="start-actions-row">
+          <button type="button" id="startTestBtn" class="btn btn-primary btn-lg">
+            <span class="btn-text">Launch Practice Round <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            <span class="spinner hidden"><i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> Loading
+              problem sheet…</span>
+          </button>
+          <button type="button" id="browseCatalogBtn" class="btn btn-secondary btn-lg">
+            <i class="fa-solid fa-table-list" aria-hidden="true"></i> Browse All 502 Problems
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- VIEW 2 — RESIZABLE LEETCODE WORKSPACE -->
+    <div id="codingWorkspace" class="ide-workspace hidden">
+
+      <!-- Left: Problem Statement & Tabs -->
+      <section class="ide-panel left-panel" id="leftPanel" aria-label="Problem statement">
+        <div class="panel-tabs" role="tablist" aria-label="Problem view tabs">
+          <button type="button" class="ptab-btn active" role="tab" aria-selected="true" data-ptab="description"><i
+              class="fa-solid fa-file-lines" aria-hidden="true"></i> Description</button>
+          <button type="button" class="ptab-btn" role="tab" aria-selected="false" data-ptab="editorial"><i
+              class="fa-solid fa-book-open" aria-hidden="true"></i> Editorial</button>
+          <button type="button" class="ptab-btn" role="tab" aria-selected="false" data-ptab="solutions"><i
+              class="fa-solid fa-flask" aria-hidden="true"></i> Approaches</button>
+          <button type="button" class="ptab-btn" role="tab" aria-selected="false" data-ptab="submissions"><i
+              class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> Submissions</button>
+        </div>
+
+        <div class="panel-content" id="problemContent">
+          <!-- Tab: Description -->
+          <div id="ptabPanelDescription">
+            <div class="prob-header-row">
+              <h1 id="probTitle" class="prob-title">Loading problem…</h1>
+              <div class="prob-badges-group">
+                <span id="probSolvedPill" class="solved-pill hidden">
+                  <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Solved
+                </span>
+                <span class="diff-badge badge-easy" id="probDifficulty">Easy</span>
+              </div>
+            </div>
+
+            <div class="topics-row" id="probTopics"></div>
+
+            <div id="signaturePreviewBar" class="signature-strip mb-4 hidden">
+              <span class="sig-label"><i class="fa-solid fa-function" aria-hidden="true"></i> Signature</span>
+              <code id="signaturePreviewCode"></code>
+            </div>
+
+            <div class="prob-description mb-4" id="probDesc">
+              Loading problem description…
+            </div>
+
+            <div class="section-block mb-4">
+              <h2 class="section-heading"><i class="fa-solid fa-vial" aria-hidden="true"></i> Examples</h2>
+              <div id="examplesContainer"></div>
+            </div>
+
+            <div class="section-block mb-3">
+              <h2 class="section-heading"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Constraints</h2>
+              <div id="probConstraints" class="fmt-box"></div>
+            </div>
+
+            <div class="section-block mb-3">
+              <h2 class="section-heading"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Input details
+              </h2>
+              <div id="probInputFmt" class="fmt-box"></div>
+            </div>
+
+            <div class="section-block mb-3">
+              <h2 class="section-heading"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Return
+                details</h2>
+              <div id="probOutputFmt" class="fmt-box"></div>
+            </div>
+
+            <div id="followUpBlock" class="section-block mb-4 hidden">
+              <h2 class="section-heading is-followup"><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>
+                Follow-up</h2>
+              <div id="probFollowUp" class="fmt-box is-followup"></div>
+            </div>
+
+            <div class="prob-meta-bar mb-4">
+              <div class="meta-item"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Acceptance <strong
+                  id="metaAcceptance">—</strong></div>
+              <div class="meta-item"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Submissions <strong
+                  id="metaSubmissions">—</strong></div>
+              <div class="meta-item"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Track <strong
+                  id="metaRole">—</strong></div>
+            </div>
+
+            <div class="accordion-group mt-4 mb-4">
+              <div class="accordion-item is-hints" id="accordionHintsCard">
+                <button type="button" class="accordion-header" id="btnToggleHints" aria-expanded="false"
+                  aria-controls="hintsBody">
+                  <span><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Hints (<span
+                      id="hintsCount">0</span>)</span>
+                  <i class="fa-solid fa-chevron-down acc-icon" aria-hidden="true"></i>
+                </button>
+                <div class="accordion-body hidden" id="hintsBody"></div>
+              </div>
+
+              <div class="accordion-item is-similar" id="accordionSimilarCard">
+                <button type="button" class="accordion-header" id="btnToggleSimilar" aria-expanded="false"
+                  aria-controls="similarBody">
+                  <span><i class="fa-solid fa-clone" aria-hidden="true"></i> Similar questions</span>
+                  <i class="fa-solid fa-chevron-down acc-icon" aria-hidden="true"></i>
+                </button>
+                <div class="accordion-body hidden" id="similarBody"></div>
+              </div>
+
+              <div class="accordion-item is-discussion" id="accordionDiscussionCard">
+                <button type="button" class="accordion-header" id="btnToggleDiscussion" aria-expanded="false"
+                  aria-controls="discussionBody">
+                  <span><i class="fa-solid fa-comments" aria-hidden="true"></i> Complexity &amp; Tips</span>
+                  <i class="fa-solid fa-chevron-down acc-icon" aria-hidden="true"></i>
+                </button>
+                <div class="accordion-body hidden" id="discussionBody">
+                  <p class="accordion-note">
+                    Implement the predefined method cleanly and return the required type directly (you can still use
+                    <code>print</code> / <code>console.log</code> / <code>cout</code> for debugging — output appears under
+                    Stdout without affecting the verdict).
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab: Editorial -->
+          <div id="ptabPanelEditorial" class="hidden">
+            <h2 class="section-heading mb-3"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Intuition
+              &amp; Complexity Guide</h2>
+            <div id="editorialNotesContainer" class="flex flex-col gap-3"></div>
+          </div>
+
+          <!-- Tab: Approaches -->
+          <div id="ptabPanelSolutions" class="hidden">
+            <h2 class="section-heading mb-3"><i class="fa-solid fa-flask" aria-hidden="true"></i> Structured
+              Problem-Solving Patterns</h2>
+            <div id="approachesNotesContainer" class="flex flex-col gap-3"></div>
+          </div>
+
+          <!-- Tab: Submissions -->
+          <div id="ptabPanelSubmissions" class="hidden">
+            <h2 class="section-heading mb-3"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+              Submissions</h2>
+            <div id="submissionsListContainer"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vertical Drag Resizer -->
+      <div id="verticalResizer" class="split-resizer is-vertical" role="separator" aria-orientation="vertical"
+        aria-label="Resize problem and editor panels" aria-valuemin="25" aria-valuemax="72" aria-valuenow="44"
+        tabindex="0" title="Drag to resize panels (double-click to reset)"></div>
+
+      <!-- Right: Code Editor + Bottom Testcase/Result Console -->
+      <section class="ide-panel right-panel" id="rightPanel" aria-label="Code editor and console">
+
+        <div class="editor-section">
+          <div class="editor-header">
+            <div class="editor-header-left">
+              <label class="sr-only" for="langSelect">Programming language</label>
+              <select id="langSelect" class="lang-select-pill">
+                <option value="python">Python 3</option>
+                <option value="cpp">C++17</option>
+                <option value="java">Java</option>
+                <option value="javascript">JavaScript</option>
+              </select>
+              <span class="editor-mode-chip" id="editorModeChip" title="LeetCode predefined Solution function mode">
+                <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                <span id="editorModeLabel">Auto Wrapper</span>
+              </span>
+            </div>
+
+            <div class="editor-toolbar-actions" role="toolbar" focusgroup="toolbar wrap"
+              aria-label="Code editor actions" aria-controls="editor">
+              <div class="toolbar-group" role="group" aria-label="Editor font size">
+                <button type="button" id="fontDecBtn" class="icon-tool-btn" aria-label="Decrease font size"
+                  title="Decrease font size">A-</button>
+                <span id="fontSizeLabel" class="font-size-readout tabular-nums">14px</span>
+                <button type="button" id="fontIncBtn" class="icon-tool-btn" aria-label="Increase font size"
+                  title="Increase font size">A+</button>
+              </div>
+              <span role="separator" aria-orientation="vertical" class="toolbar-sep"></span>
+              <div class="toolbar-group" role="group" aria-label="Code actions">
+                <button type="button" id="copyCodeBtn" class="icon-tool-btn" aria-label="Copy code" title="Copy code">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i> Copy
+                </button>
+                <button type="button" id="resetCodeBtn" class="icon-tool-btn" title="Reset to predefined starter code">
+                  <i class="fa-solid fa-arrow-rotate-left" aria-hidden="true"></i> Reset
+                </button>
+                <button type="button" id="maxEditorBtn" class="icon-tool-btn" aria-pressed="false"
+                  aria-label="Maximize code editor" title="Maximize editor">
+                  <i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <span id="editorToolbarStatus" role="status" class="visually-hidden"></span>
+          </div>
+
+          <div id="editor" class="ace-editor-instance"></div>
+
+          <div class="editor-statusbar">
+            <span class="status-hint"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> Run &nbsp;·&nbsp; <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> Submit</span>
+            <span id="cursorPosLabel" class="tabular-nums">Ln 1, Col 1</span>
+          </div>
+        </div>
+
+        <!-- Horizontal Drag Resizer -->
+        <div id="horizontalResizer" class="split-resizer is-horizontal" role="separator" aria-orientation="horizontal"
+          aria-label="Resize code editor and testcase console" aria-valuemin="130" aria-valuemax="520"
+          aria-valuenow="250" tabindex="0" title="Drag to resize console (double-click to reset)"></div>
+
+        <div class="drawer-section" id="testDrawer">
+          <div class="drawer-header">
+            <div class="drawer-tabs" role="tablist" aria-label="Test console tabs">
+              <button type="button" class="dtab-btn active" role="tab" aria-selected="true" id="tabTestcase"><i
+                  class="fa-solid fa-square-check" aria-hidden="true"></i> Testcase</button>
+              <button type="button" class="dtab-btn" role="tab" aria-selected="false" id="tabTestResult"><i
+                  class="fa-solid fa-terminal" aria-hidden="true"></i> Test Result</button>
+            </div>
+            <div class="drawer-header-actions">
+              <button type="button" id="resetCasesBtn" class="icon-tool-btn" title="Restore sample testcases">
+                <i class="fa-solid fa-rotate" aria-hidden="true"></i> Reset cases
+              </button>
+              <button type="button" id="toggleDrawerBtn" class="drawer-toggle-btn" aria-expanded="true"
+                title="Collapse or expand console" aria-label="Toggle result drawer">
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="drawer-body" id="drawerBody">
+            <div id="testcaseTabContent">
+              <div class="tc-cases-row">
+                <div class="tc-cases-bar" id="tcInputCasesBar"></div>
+                <button type="button" id="addCustomCaseBtn" class="tc-add-btn" title="Add custom testcase"
+                  aria-label="Add custom testcase">
+                  <i class="fa-solid fa-plus" aria-hidden="true"></i> Case
+                </button>
+              </div>
+              <div class="output-diff-grid is-testcase-edit mt-2" id="tcInputFields">
+                <div class="diff-field-card is-span-2">
+                  <label for="testcaseInputDisplay"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
+                    Input (editable)</label>
+                  <textarea id="testcaseInputDisplay" class="tc-input-textarea" rows="3" spellcheck="false"
+                    aria-label="Editable testcase input"></textarea>
+                </div>
+                <div class="diff-field-card">
+                  <label for="testcaseOutputDisplay"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                    Expected Output</label>
+                  <textarea id="testcaseOutputDisplay" class="tc-input-textarea is-expected" rows="3" spellcheck="false"
+                    aria-label="Expected output"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div id="testResultTabContent" class="hidden">
+              <div id="idleState" class="text-center py-4">
+                <p class="drawer-idle-text">
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                  Run your <code>Solution</code> function against editable sample cases, or click <strong>Submit</strong>
+                  to evaluate all hidden cases.
+                </p>
+              </div>
+              <div id="activeState" class="hidden" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- PROBLEM SHEET MODAL -->
+  <div id="probListModal" class="modal-overlay hidden" role="dialog" aria-modal="true"
+    aria-labelledby="probListHeading">
+    <div class="glass-card modal-content problem-list-modal">
+      <div class="modal-header">
+        <div class="pl-header-left">
+          <h2 id="probListHeading">
+            <i class="fa-solid fa-table-list" aria-hidden="true"></i> Problem Explorer
+          </h2>
+          <div class="pl-mode-tabs" role="tablist" aria-label="Problem list source">
+            <button type="button" id="plTabCatalog" class="pl-mode-tab active" role="tab" aria-selected="true">All DSA Sheet (<span id="plTotalBadge">502</span>)</button>
+            <button type="button" id="plTabRound" class="pl-mode-tab" role="tab" aria-selected="false">Active Set (<span id="plRoundCount">0</span>)</button>
+          </div>
+        </div>
+        <button type="button" id="closeProbListModalBtn" class="modal-close"
+          aria-label="Close problem list">&times;</button>
+      </div>
+
+      <div id="catalogFiltersBar" class="catalog-filters">
+        <input type="search" id="catalogSearchInput" class="catalog-input" placeholder="Search 502 DSA problems by title, subtopic, or topic…" aria-label="Search problems">
+        <select id="catalogTopicSelect" class="catalog-select" aria-label="Filter by topic">
+          <option value="all">All Topics</option>
+        </select>
+        <select id="catalogDiffSelect" class="catalog-select" aria-label="Filter by difficulty">
+          <option value="">All Difficulties</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </div>
+
+      <div class="table-responsive problem-list-scroll" tabindex="0" role="region" aria-labelledby="probListHeading">
+        <table class="problem-list-table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Title</th>
+              <th scope="col">Difficulty</th>
+              <th scope="col">Topics</th>
+              <th scope="col">Acceptance</th>
+              <th scope="col" class="pl-action">Status</th>
+            </tr>
+          </thead>
+          <tbody id="probListTableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="catalogPaginationBar" class="catalog-pagination">
+        <span id="catalogRangeInfo" class="accordion-note tabular-nums">Loading catalog…</span>
+        <div class="catalog-page-btns">
+          <button type="button" id="catalogPrevBtn" class="icon-tool-btn" disabled><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> Prev</button>
+          <span id="catalogPageLabel" class="font-size-readout tabular-nums">Page 1</span>
+          <button type="button" id="catalogNextBtn" class="icon-tool-btn" disabled>Next <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/coding.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start PrepAI (Full Stack)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/backend",
+      "program": "${workspaceFolder}/backend/server.js",
+      "preLaunchTask": "Start MySQL (Port 3306)",
+      "console": "integratedTerminal",
+      "restart": true
+    }
+  ]
+}
